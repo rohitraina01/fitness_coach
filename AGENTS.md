@@ -58,10 +58,11 @@ Whenever the trainee submits a workout report (or raw gym log), execute the **7-
    - Parse input into normalized exercises, load, units, reps, set types (Warm-up, Working, Drop Set), and RIR.
    - Detect ambiguities (e.g. dumbbell load per hand vs combined; machine weight differences).
    - Prompt for clarification only when decision-critical; otherwise document assumptions explicitly.
-2. **STAGE 2: RETRIEVE**
-   - Run `python scripts/coach_brief_context.py` to pull live days-elapsed, 14-day volume, Rule 9 lock status, and per-exercise CSV baselines/PRs.
-   - Read `COACH_MEMORY.md`, `CURRENT_STATUS.md`, `CURRENT_PROGRAM.md`, and historical sets from `DATA/workout_sets.csv`.
-   - Consult the active autoregulation state and current muscle recovery map before dynamically synthesizing any subsequent workout (never copy static day templates).
+2. **STAGE 2: RETRIEVE (3-TIER BOUNDED MEMORY)**
+   - **Hot Layer (Fixed Token Budget)**: Run `python scripts/coach_brief_context.py` (which updates `CONCISE_COACH_BRIEF.md`) and read `CONCISE_COACH_BRIEF.md`, `COACH_MEMORY.md`, and `CURRENT_PROGRAM.md`.
+   - **Warm Layer (Queried in Python, Never Dumped Raw)**: `DATA/*.csv` is summarized by `coach_brief_context.py` so context stays small even across 10+ months of history.
+   - **Cold Layer (Chunk Retrieval On-Demand)**: Only open specific `WORKOUT_LOGS/YYYY/YYYY-MM/*.md` or `NUTRITION_LOGS/` files when investigating a flagged plateau, injury, or anomaly.
+   - Never copy static day templates—synthesize the next session dynamically from live telemetry.
 3. **STAGE 3: ANALYZE**
    - Compare performance under strict double-progression rules.
    - Categorize each exercise as Progression, Maintenance, Regression, or Deload/Testing.
@@ -99,11 +100,12 @@ Whenever the trainee submits a workout report (or raw gym log), execute the **7-
 
 ---
 
-## 6. INCOMING LOG BUFFER & /log WORKFLOW PROTOCOL
-- **Buffer Location**: `WORKOUT_LOGS/incoming_raw_log.txt` receives raw workout notes committed from the mobile web app.
+## 6. INCOMING LOG & CHECK-IN BUFFERS (/log WORKFLOW PROTOCOL)
+- **Workout Buffer**: `WORKOUT_LOGS/incoming_raw_log.txt` receives raw workout notes committed from the mobile web app.
+- **Nutrition / Weight / Life Buffer**: `NUTRITION_LOGS/incoming_raw_checkin.txt` receives raw app exports (weight, calories, protein, steps, sleep, stress, life context) from the mobile web app.
 - **Trigger**: When the trainee submits `/log` in chat (or says "process my incoming log"):
-  1. Check `WORKOUT_LOGS/incoming_raw_log.txt`.
-  2. If text is present, combine it with any additional notes in chat and execute the **7-Stage Workflow** automatically (or via `python scripts/ingest_workout.py --from-buffer`).
-  3. Reset `WORKOUT_LOGS/incoming_raw_log.txt` to `(No pending unprocessed logs)`.
-  4. Run `python scripts/export_mobile.py` and commit/push to `origin/master` so the trainee's phone immediately shows the next prescribed session.
-- **Direct Chat Paste**: If the trainee pastes workout text directly into chat as `/log <workout notes>`, process that text immediately under the same workflow.
+  1. Check **both** `WORKOUT_LOGS/incoming_raw_log.txt` and `NUTRITION_LOGS/incoming_raw_checkin.txt`.
+  2. If check-in text is present, parse & normalize any weight/calories/protein/steps/sleep/life notes into `DATA/body_metrics.csv`, `DATA/nutrition.csv`, and `DATA/daily_checkin.csv`, then reset `NUTRITION_LOGS/incoming_raw_checkin.txt` to `(No pending unprocessed check-ins)`.
+  3. If workout text is present, combine it with any additional notes in chat and execute the **7-Stage Workflow** (`python scripts/ingest_workout.py --from-buffer`), then reset `WORKOUT_LOGS/incoming_raw_log.txt` to `(No pending unprocessed logs)`.
+  4. Run `python scripts/export_mobile.py` (which also refreshes `CONCISE_COACH_BRIEF.md`), run `audit_integrity.py` & `audit_program.py`, and commit/push to `origin/master` so the trainee's phone immediately reflects the updated state.
+- **Direct Chat Paste**: If the trainee pastes workout or nutrition text directly into chat as `/log <notes>`, process that text immediately under the same workflow.

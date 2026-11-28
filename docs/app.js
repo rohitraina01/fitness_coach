@@ -55,6 +55,7 @@ document.addEventListener("DOMContentLoaded", () => {
   fetchStaticData();
   fetchRecentLogs();
   checkRemoteBuffer();
+  checkRemoteCheckinBuffer();
 });
 
 // 2. Tab Navigation
@@ -447,7 +448,7 @@ function toBase64Utf8(str) {
   }));
 }
 
-async function pushLogToGitHub(rawText, sessionType) {
+async function commitRepoFile(filePath, contentBuilder, commitMessage) {
   let token = getActiveGitHubToken();
   const repo = localStorage.getItem(GH_REPO_KEY) || DEFAULT_REPO;
 
@@ -455,11 +456,11 @@ async function pushLogToGitHub(rawText, sessionType) {
     return { success: false, reason: "no_token" };
   }
 
-  const filePath = "WORKOUT_LOGS/incoming_raw_log.txt";
   const apiUrl = `https://api.github.com/repos/${repo}/contents/${filePath}`;
 
   async function tryCommit(authToken) {
     let sha = null;
+    let existingContent = "";
     try {
       const getRes = await fetch(apiUrl, {
         headers: {
@@ -470,18 +471,17 @@ async function pushLogToGitHub(rawText, sessionType) {
       if (getRes.ok) {
         const fileData = await getRes.json();
         sha = fileData.sha;
+        if (fileData.content) {
+          existingContent = decodeURIComponent(escape(atob(fileData.content.replace(/\n/g, ""))));
+        }
       }
     } catch (e) {
       console.warn("Could not check existing SHA:", e);
     }
 
-    const now = new Date();
-    const dateStr = now.toISOString().split("T")[0];
-    const timeStr = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
-    const fileContent = `# INCOMING WORKOUT LOG BUFFER\n# Date: ${dateStr} ${timeStr}\n# Session: ${sessionType}\n\n${rawText}\n`;
-
+    const fileContent = contentBuilder(existingContent);
     const payload = {
-      message: `chore(log): incoming ${sessionType} workout from mobile buffer [skip ci]`,
+      message: commitMessage,
       content: toBase64Utf8(fileContent),
       branch: "master"
     };
@@ -499,11 +499,10 @@ async function pushLogToGitHub(rawText, sessionType) {
       });
 
       if (putRes.ok || putRes.status === 201 || putRes.status === 200) {
-        return { success: true };
-      } else {
-        const errData = await putRes.json().catch(() => ({}));
-        return { success: false, status: putRes.status, reason: errData.message || `HTTP ${putRes.status}` };
+        return { success: true, content: fileContent };
       }
+      const errData = await putRes.json().catch(() => ({}));
+      return { success: false, status: putRes.status, reason: errData.message || `HTTP ${putRes.status}` };
     } catch (err) {
       return { success: false, reason: err.message || "Network Error" };
     }
@@ -511,10 +510,8 @@ async function pushLogToGitHub(rawText, sessionType) {
 
   let res = await tryCommit(token);
 
-  // Self-healing fallback: if custom token failed with 401/403, retry with embedded write token
   const embedded = getEmbeddedWriteToken();
   if (!res.success && (res.status === 403 || res.status === 401) && token !== embedded) {
-    console.warn("Custom token failed with", res.status, "- retrying with default write token...");
     const retryRes = await tryCommit(embedded);
     if (retryRes.success) {
       localStorage.removeItem(GH_TOKEN_KEY);
@@ -524,6 +521,130 @@ async function pushLogToGitHub(rawText, sessionType) {
   }
 
   return res;
+}
+
+async function pushLogToGitHub(rawText, sessionType) {
+  const now = new Date();
+  const dateStr = now.toISOString().split("T")[0];
+  const timeStr = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  return commitRepoFile(
+    "WORKOUT_LOGS/incoming_raw_log.txt",
+    () => `# INCOMING WORKOUT LOG BUFFER\n# Date: ${dateStr} ${timeStr}\n# Session: ${sessionType}\n\n${rawText}\n`,
+    `chore(log): incoming ${sessionType} workout from mobile buffer [skip ci]`
+  );
+}
+
+const CHECKIN_HEADER = `# INCOMING NUTRITION, WEIGHT & LIFE CHECK-IN BUFFER\n# Paste any raw export from your calorie/weight app, sleep hours, steps, or life notes from the mobile web app.\n# Running /log will parse and clean these into DATA/body_metrics.csv, DATA/nutrition.csv, and DATA/daily_checkin.csv.\n`;
+
+async function submitRawCheckin() {
+  const textarea = document.getElementById("rawCheckinInput");
+  const btn = document.getElementById("btnSubmitCheckin");
+  const text = textarea ? textarea.value.trim() : "";
+  if (!text) {
+    showToast("Paste weight, nutrition, sleep, or life notes first.");
+    return;
+  }
+
+  const now = new Date();
+  const stamp = `${now.toISOString().split("T")[0]} ${now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}`;
+  const block = `--- Check-In (${stamp}) ---\n${text}`;
+
+  if (btn) {
+    btn.disabled = true;
+    btn.innerText = "Syncing...";
+  }
+
+  const res = await commitRepoFile(
+    "NUTRITION_LOGS/incoming_raw_checkin.txt",
+    (existing) => {
+      if (existing && !existing.includes("(No pending unprocessed check-ins)")) {
+        const body = existing.replace(/^#[^\n]*\n?/gm, "").trim();
+        if (body) return `${CHECKIN_HEADER}\n${body}\n\n${block}\n`;
+      }
+      return `${CHECKIN_HEADER}\n${block}\n`;
+    },
+    "chore(checkin): append raw nutrition/weight check-in from mobile [skip ci]"
+  );
+
+  if (btn) {
+    btn.disabled = false;
+    btn.innerHTML = "<span id='submitCheckinLabel'>Send Check-In</span> ➔";
+  }
+
+  if (res.success) {
+    if (textarea) textarea.value = "";
+    const body = res.content.replace(/^#[^\n]*\n?/gm, "").trim();
+    renderCheckinBufferCard(body, true);
+    showToast("✅ Raw check-in appended to Repo! Ready for /log.");
+  } else {
+    localStorage.setItem("apex_pending_checkin", block);
+    renderCheckinBufferCard(block, false);
+    showToast(`⚠️ GitHub sync failed (${res.reason}). Saved locally.`);
+  }
+}
+
+function renderCheckinBufferCard(text, synced) {
+  const card = document.getElementById("checkinBufferCard");
+  const content = document.getElementById("checkinBufferContent");
+  const tag = document.getElementById("checkinBufferStatusTag");
+  if (!card || !content) return;
+  if (!text || text.includes("(No pending unprocessed check-ins)")) {
+    card.style.display = "none";
+    return;
+  }
+  card.style.display = "block";
+  content.innerText = text;
+  if (tag) {
+    tag.className = synced ? "buffer-status-tag synced" : "buffer-status-tag cached";
+    tag.innerText = synced ? "🟢 Synced to Repo Buffer" : "🟡 Cached on Device";
+  }
+}
+
+async function checkRemoteCheckinBuffer() {
+  const repo = localStorage.getItem(GH_REPO_KEY) || DEFAULT_REPO;
+  const rawUrl = `https://raw.githubusercontent.com/${repo}/master/NUTRITION_LOGS/incoming_raw_checkin.txt?t=${Date.now()}`;
+  try {
+    const res = await fetch(rawUrl, { cache: "no-store" });
+    if (res.ok) {
+      const text = await res.text();
+      if (text && !text.includes("(No pending unprocessed check-ins)")) {
+        const body = text.replace(/^#[^\n]*\n?/gm, "").trim();
+        if (body) {
+          renderCheckinBufferCard(body, true);
+          return;
+        }
+      }
+    }
+  } catch (e) {}
+  const local = localStorage.getItem("apex_pending_checkin");
+  if (local) renderCheckinBufferCard(local, false);
+}
+
+function copyCheckinAsPrompt() {
+  const textarea = document.getElementById("rawCheckinInput");
+  const text = textarea ? textarea.value.trim() : "";
+  if (!text) { showToast("Type or paste check-in notes first."); return; }
+  copyTextToClipboard(`/log\n# Check-In\n${text}`).then(() => showToast("📋 Copied check-in!"));
+}
+
+function copyCheckinBuffer() {
+  const content = document.getElementById("checkinBufferContent");
+  const text = content ? content.innerText.trim() : "";
+  if (!text) return;
+  copyTextToClipboard(`/log\n# Check-In\n${text}`).then(() => showToast("📋 Copied buffered check-in!"));
+}
+
+async function clearCheckinBuffer() {
+  if (!confirm("Clear this buffered check-in from the repository?")) return;
+  const res = await commitRepoFile(
+    "NUTRITION_LOGS/incoming_raw_checkin.txt",
+    () => `${CHECKIN_HEADER}\n(No pending unprocessed check-ins)\n`,
+    "chore(checkin): reset check-in buffer [skip ci]"
+  );
+  localStorage.removeItem("apex_pending_checkin");
+  const card = document.getElementById("checkinBufferCard");
+  if (card) card.style.display = "none";
+  showToast(res.success ? "🗑️ Check-in buffer cleared." : "Cleared local cache.");
 }
 
 // 9. Log Submission Workflow

@@ -1,0 +1,5 @@
+# INCOMING NUTRITION, WEIGHT & LIFE CHECK-IN BUFFER
+# Paste any raw export from your calorie/weight app, sleep hours, steps, or life notes from the mobile web app.
+# Running /log will parse and clean these into DATA/body_metrics.csv, DATA/nutrition.csv, and DATA/daily_checkin.csv.
+
+(No pending unprocessed check-ins)

@@ -171,6 +171,39 @@
         </div>
       </div>
 
+      <!-- Nutrition, Weight & Life Check-In (Raw Layer Buffer) -->
+      <div class="section-title" style="margin-top:20px;">
+        <h2>Nutrition, Weight &amp; Life Check-In</h2>
+        <p>Paste any export from your calorie/weight app, sleep hours, steps, or soreness. Saves to <code>NUTRITION_LOGS/incoming_raw_checkin.txt</code> for <code>/log</code>.</p>
+      </div>
+
+      <div class="log-input-box">
+        <textarea id="rawCheckinInput" placeholder="Morning weight: 71.8 kg&#10;Calories: 1840 kcal | Protein: 146g | Steps: 8400&#10;Sleep: 6.5h, stressed from work&#10;(Or paste any raw export from your nutrition/weight app)"></textarea>
+        <div class="input-actions">
+          <button type="button" class="btn-copy-prompt" onclick="copyCheckinAsPrompt()" title="Copy check-in for chat">
+            📋 Copy
+          </button>
+          <button class="btn-submit" id="btnSubmitCheckin" onclick="submitRawCheckin()">
+            <span id="submitCheckinLabel">Send Check-In</span> ➔
+          </button>
+        </div>
+      </div>
+
+      <div class="buffer-card" id="checkinBufferCard" style="display:none;">
+        <div class="buffer-header">
+          <div class="buffer-title-wrap">
+            <span class="buffer-badge">RAW CHECK-IN</span>
+            <span class="buffer-status-tag synced" id="checkinBufferStatusTag">🟢 Synced to Repo</span>
+          </div>
+          <span class="buffer-time" id="checkinBufferTime">Pending /log</span>
+        </div>
+        <div class="buffer-content" id="checkinBufferContent"></div>
+        <div class="buffer-actions">
+          <button class="btn-buffer-action copy" onclick="copyCheckinBuffer()">📋 Copy</button>
+          <button class="btn-buffer-action clear" onclick="clearCheckinBuffer()">🗑️ Clear</button>
+        </div>
+      </div>
+
       <!-- GitHub Direct Sync (1-Time Setup) Accordion -->
       <details class="gh-sync-setup-box" id="ghSyncBox">
         <summary class="gh-sync-summary">

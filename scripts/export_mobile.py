@@ -575,6 +575,18 @@ def export():
     # 5. Cross-Platform Date-Wise Recent Logs Export (Last 7 Sessions)
     export_recent_logs()
 
+    # 6. Refresh Fixed-Size Concise Coach Brief (Hot Memory Layer)
+    try:
+        import sys
+        scripts_dir = os.path.dirname(os.path.abspath(__file__))
+        if scripts_dir not in sys.path:
+            sys.path.insert(0, scripts_dir)
+        import coach_brief_context
+        coach_brief_context.write_concise_brief()
+        print("Concise coach brief updated: CONCISE_COACH_BRIEF.md")
+    except Exception as cb_err:
+        print(f"Warning updating concise brief: {cb_err}")
+
 def build_live_dashboard_data(next_workout_content):
     import csv
     from datetime import datetime

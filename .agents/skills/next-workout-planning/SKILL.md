@@ -9,10 +9,11 @@ description: Dynamically synthesizes the optimal next session prescription in re
 Triggered after completing workout analysis, or when the trainee requests or unlocks their upcoming gym prescription.
 
 ## 2. INPUTS & PREREQUISITES
-- Live telemetry script: `python scripts/coach_brief_context.py` (reads `DATA/workouts.csv`, `DATA/workout_sets.csv`, `DATA/exercise_catalog.csv`).
+- **Hot Memory Layer**: `CONCISE_COACH_BRIEF.md` + live output of `python scripts/coach_brief_context.py` (fixed-size telemetry even across 10+ months).
 - Dynamic coaching framework & approved exercise pool: `CURRENT_PROGRAM.md`.
 - Continuous recovery, soreness, and outside-activity context: `COACH_MEMORY.md`.
 - Physique priorities & progression rules: `GOALS.md` and `COACHING_RULES.md`.
+- **Cold Layer (On-Demand Only)**: Open specific `WORKOUT_LOGS/YYYY/YYYY-MM/*.md` files only when investigating a flagged plateau or anomaly.
 
 ## 3. STEP-BY-STEP PROCEDURE
 1. **Run Real-Time Telemetry Brief**:

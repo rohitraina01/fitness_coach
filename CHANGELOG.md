@@ -1,4 +1,8 @@
 ### [2026-11-28 - Update 2.0] - Dynamic Push Ingestion (PRs), Triceps Feedback & Dynamic Pull Synthesis
+- **Mobile Raw Nutrition/Weight Buffer & 3-Tier Memory Architecture (`CONCISE_COACH_BRIEF.md`)**:
+  - Added `NUTRITION_LOGS/incoming_raw_checkin.txt` and a dedicated **Nutrition, Weight & Life Check-In** raw layer box in the mobile app (`docs/index.html`, `docs/app.js`, `bridge/web/`) that appends raw calorie/protein/weight app exports or life notes directly to GitHub for `/log` normalization.
+  - Upgraded `scripts/coach_brief_context.py` and `scripts/export_mobile.py` to auto-generate fixed-size `CONCISE_COACH_BRIEF.md` (Hot Memory Layer) while keeping full CSVs (Warm Layer) queried in Python and full historical Markdown logs (Cold Layer) pulled only on demand—preventing context bloat across 10+ months.
+  - Updated `AGENTS.md`, `.agents/skills/log/SKILL.md`, and `.agents/skills/next-workout-planning/SKILL.md` for dual-buffer `/log` ingestion and 3-tier memory retrieval.
 - **Clinical Diagnostics Engine & Live Mobile Progress Dashboard**:
   - Added `DATA/daily_checkin.csv` for sleep, stress, energy, bodyweight, nutrition, and life-context tracking.
   - Upgraded `scripts/coach_brief_context.py` with automated clinical flags: training cadence (`7d/14d/30d`), stale biometrics/nutrition gaps (`48d+`), stagnation/below-peak alerts (`INCLINE_DB_PRESS`, `LAT_PULLDOWN`, `EZ_BAR_CURL`), >25% suspicious form-audit jumps (`SMITH_BENCH`, `LEG_EXTENSION`, `DEADBUG`), and >40% intra-session fatigue crashes (`OVERHEAD_TRICEPS_EXT`, `PEC_DECK_FLY`).
