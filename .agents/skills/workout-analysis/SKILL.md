@@ -1,6 +1,6 @@
 ---
 name: workout-analysis
-description: Analyzes an ingested workout against historical baselines, evaluates progressive overload, identifies bottlenecks, and provides strict coaching feedback.
+description: Analyzes an ingested workout against historical baselines, evaluates progressive overload, flags plateaus/form spikes/fatigue crashes, and provides strict coaching feedback.
 ---
 
 # SKILL: WORKOUT ANALYSIS
@@ -9,28 +9,28 @@ description: Analyzes an ingested workout against historical baselines, evaluate
 Triggered immediately following workout ingestion or when evaluating training progression over recent sessions.
 
 ## 2. INPUTS & PREREQUISITES
-- The newly ingested workout sets.
-- Historical records from `DATA/workout_sets.csv` and previous workout markdown files.
-- Current programming rules in `COACHING_RULES.md` and goals in `GOALS.md`.
+- Live diagnostic brief from `python scripts/coach_brief_context.py`.
+- Historical records from `DATA/workout_sets.csv`, `DATA/workouts.csv`, `DATA/daily_checkin.csv`, `DATA/body_metrics.csv`, and `DATA/nutrition.csv`.
+- Current programming rules in `COACHING_RULES.md`, `MASTER_COACH_PROMPT.md`, and `GOALS.md`.
 
 ## 3. STEP-BY-STEP PROCEDURE
-1. **Retrieve Baselines**: For each exercise performed, query the most recent preceding session with the identical `exercise_id`.
+1. **Run Clinical Diagnostics (`python scripts/coach_brief_context.py`)**:
+   - Inspect every automated flag before writing feedback:
+     - **STAGNANT / BELOW PEAK**: Identify lifts that stalled or regressed across ≥2 sessions and diagnose root cause (frequency gap, protein deficit, sleep, or exercise order).
+     - **FORM AUDIT (> +25% sudden rep/load jump)**: Never blindly praise sudden leaps—explicitly instruct trainee to verify full ROM, tempo, and zero bounce.
+     - **FATIGUE CRASH (≥ 40% Set 1 → Set 2 drop)**: Diagnose 0-RIR burnout, inadequate rest, or glycogen depletion.
+     - **STALE NUTRITION / WEIGH-IN DATA (> 7 days)**: Explicitly call out missing weight, calories, protein, or sleep logs as a limiting coaching blind spot.
 2. **Double Progression Evaluation**:
-   - Compare load, reps, and RIR.
-   - Classify movement: **Progression** (increased reps or weight with stable form), **Maintained** (identical performance), or **Regression** (fewer reps or reduced load).
-3. **Volume & Fatigue Audit**:
-   - Calculate total hard working sets per target muscle group.
-   - Detect excessive volume or redundant exercises (e.g. front raises combined with heavy pressing).
-   - Evaluate exercise order: were priority muscles (lateral delts, upper chest) placed early?
-4. **Formulate Coaching Evaluation**:
-   - Follow the 7-stage coaching response protocol in `MASTER_COACH_PROMPT.md`.
-   - Never offer empty encouragement; highlight genuine progressive overload or identify failure points.
+   - Compare load, reps, and RIR against the most recent session of the exact same `exercise_id`.
+   - Classify each movement: **Progression**, **Maintained**, or **Regression**.
+3. **Volume, Cadence & Fatigue Audit**:
+   - Audit session duration against the 50–55 min cap and detect unprescribed junk sets/dropsets.
+   - Audit 14-day training frequency and muscle volume against `GOALS.md`.
+4. **Formulate Strict Coaching Evaluation (Coach Backbone)**:
+   - Follow the 7-stage protocol in `MASTER_COACH_PROMPT.md`.
+   - Zero unearned praise; never flip scientifically sound programming merely to appease a remark.
 
 ## 4. OUTPUTS
 - Coaching analysis section appended to the workout markdown log.
-- Performance classification flags.
-- Actionable feedback presented to trainee.
-
-## 5. VALIDATION & ERROR HANDLING
-- Ensure comparison is made against the **same exercise**, not an arbitrary previous day.
-- Never equate dumbbell weight with barbell weight or compare different cable pulley stacks directly.
+- Updated `COACH_MEMORY.md` and `CURRENT_STATUS.md`.
+- Strict, actionable feedback presented to trainee.

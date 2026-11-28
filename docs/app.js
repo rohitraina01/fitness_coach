@@ -1128,10 +1128,22 @@ function initExerciseChips() {
 function renderProgressTab(data) {
   if (!data) return;
 
-  // 1. Trend Summary Cards
+  // 1. Trend Summary Cards & Live Bottlenecks
   if (data.trend_summary) {
     const rateEl = document.getElementById("trendOverloadRate");
-    if (rateEl) rateEl.innerText = data.trend_summary.overload_rate || "85.7%";
+    const subEl = document.getElementById("trendOverloadSub");
+    const phaseEl = document.getElementById("trendPhaseVal");
+    const volEl = document.getElementById("trendWeeklyVol");
+    if (rateEl) rateEl.innerText = data.trend_summary.overload_rate || "--";
+    if (subEl) subEl.innerText = data.trend_summary.overload_summary || "";
+    if (phaseEl) phaseEl.innerText = data.trend_summary.current_phase || "Dynamic Recomp";
+    if (volEl) volEl.innerText = data.trend_summary.weekly_volume || "";
+  }
+  if (Array.isArray(data.bottlenecks) && data.bottlenecks.length > 0) {
+    const bnList = document.getElementById("bottleneckList");
+    if (bnList) {
+      bnList.innerHTML = data.bottlenecks.map(b => `<div class="bn-item">${b}</div>`).join("");
+    }
   }
 
   // 2. Muscle Volume List

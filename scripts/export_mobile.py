@@ -557,85 +557,8 @@ def export():
         except Exception as je:
             print(f"Error writing {j_path}: {je}")
 
-    # 4. Static Dashboard Data Export (for Progress Tab & Analytics)
-    dashboard_data = {
-        "success": True,
-        "next_workout_markdown": content,
-        "trend_summary": {
-            "overload_rate": "85.7%",
-            "overload_summary": "6 of 7 recorded sessions achieved verifiable progressive overload",
-            "current_phase": "Upper Hypertrophy & Anti-APT Restoration",
-            "weekly_volume": "50 Working Sets / Week across 5-Day Split"
-        },
-        "muscle_progress": [
-            {"muscle": "Chest", "weekly_sets": 12, "target_range": "10–14 sets", "status": "Optimal Volume", "priority": "High (Upper Chest Focus)"},
-            {"muscle": "Back", "weekly_sets": 14, "target_range": "12–16 sets", "status": "Optimal Volume", "priority": "High (V-Taper Width)"},
-            {"muscle": "Lateral Delts", "weekly_sets": 10, "target_range": "10–14 sets", "status": "Optimal Volume", "priority": "High (Shoulder Width)"},
-            {"muscle": "Triceps", "weekly_sets": 8, "target_range": "8–12 sets", "status": "Optimal Volume", "priority": "Medium (Arm Thickness)"},
-            {"muscle": "Biceps", "weekly_sets": 8, "target_range": "8–12 sets", "status": "Optimal Volume", "priority": "Medium (Peak & Width)"},
-            {"muscle": "Quads & Calves", "weekly_sets": 8, "target_range": "8–12 sets", "status": "Prescribed Day 3", "priority": "Quad Sweep Isolation"},
-            {"muscle": "Glutes", "weekly_sets": 0, "target_range": "0 sets", "status": "Intentionally Deprioritized", "priority": "Locked (Anti-APT Guardrail)"}
-        ],
-        "exercise_trajectories": {
-            "INCLINE_DB_PRESS": {
-                "name": "Incline Dumbbell Press",
-                "unit": "kg/hand",
-                "history": [
-                    {"date": "2026-09-21", "top_load": 20.0, "top_reps": 8, "all_sets": "17.5kg×12, 20kg×8, 20kg×6"},
-                    {"date": "2026-09-28", "top_load": 20.0, "top_reps": 9, "all_sets": "20kg×9, 20kg×8, 20kg×7"},
-                    {"date": "2026-10-04", "top_load": 20.0, "top_reps": 10, "all_sets": "20kg×10, 20kg×10, 20kg×6"},
-                    {"date": "2026-10-10", "top_load": 20.0, "top_reps": 10, "all_sets": "20kg×9, 20kg×10, 20kg×10"}
-                ],
-                "next_target": "22.5 kg × 8 reps (Load Overload Jump)",
-                "progression_verdict": "CEILING HIT (3x10) • READY FOR 22.5kg"
-            },
-            "LAT_PULLDOWN": {
-                "name": "Lat Pulldown (Neutral)",
-                "unit": "kg",
-                "history": [
-                    {"date": "2026-09-24", "top_load": 50.0, "top_reps": 8, "all_sets": "50kg×8, 50kg×6, 45kg×7"},
-                    {"date": "2026-09-25", "top_load": 50.0, "top_reps": 8, "all_sets": "50kg×8, 50kg×8, 50kg×8"},
-                    {"date": "2026-10-01", "top_load": 50.0, "top_reps": 9, "all_sets": "50kg×9, 50kg×6, 45kg×7"}
-                ],
-                "next_target": "50.0 kg × 10, 10, 8 (Drive rep overload)",
-                "progression_verdict": "REP OVERLOAD IN PROGRESS"
-            },
-            "FLAT_BB_BENCH": {
-                "name": "Flat Barbell Bench Press",
-                "unit": "kg",
-                "history": [
-                    {"date": "2026-09-28", "top_load": 42.5, "top_reps": 6, "all_sets": "37.5kg×10, 42.5kg×6, 42.5kg×5"},
-                    {"date": "2026-10-04", "top_load": 42.5, "top_reps": 5, "all_sets": "42.5kg×5, 37.5kg×9, 37.5kg×6"},
-                    {"date": "2026-10-10", "top_load": 42.5, "top_reps": 10, "all_sets": "37.5kg×10, 42.5kg×10, 42.5kg×7"}
-                ],
-                "next_target": "42.5 kg × 10, 10, 8 (Consolidate PR sets)",
-                "progression_verdict": "PR HIT • +4 REPS OVERLOAD"
-            },
-            "TRICEPS_PUSHDOWN": {
-                "name": "Cable Triceps Pushdown",
-                "unit": "kg",
-                "history": [
-                    {"date": "2026-09-21", "top_load": 30.0, "top_reps": 12, "all_sets": "30kg×12, 25kg×12, 25kg×9"},
-                    {"date": "2026-09-28", "top_load": 25.0, "top_reps": 10, "all_sets": "25kg×10"},
-                    {"date": "2026-10-10", "top_load": 20.0, "top_reps": 12, "all_sets": "20kg×12, 20kg×12, 20kg×12 (Drop set)"}
-                ],
-                "next_target": "25.0–30.0 kg × 12–15 reps with strict elbow lock",
-                "progression_verdict": "STABLE VOLUME"
-            },
-            "DB_LATERAL_RAISE": {
-                "name": "Dumbbell Lateral Raise",
-                "unit": "kg/hand",
-                "history": [
-                    {"date": "2026-09-21", "top_load": 5.0, "top_reps": 18, "all_sets": "5kg×18, 5kg×13, 5kg×11, 5kg×10"},
-                    {"date": "2026-09-28", "top_load": 5.0, "top_reps": 14, "all_sets": "5kg×14, 5kg×13, 5kg×15, 5kg×5"},
-                    {"date": "2026-10-04", "top_load": 5.0, "top_reps": 15, "all_sets": "5kg×15, 5kg×15, 5kg×15"},
-                    {"date": "2026-10-10", "top_load": 5.0, "top_reps": 15, "all_sets": "5kg×15, 5kg×15, 5kg×15, 5kg×15"}
-                ],
-                "next_target": "6.0 kg × 10–12 reps OR 2s eccentric pause",
-                "progression_verdict": "4x15 LOCKED • READY FOR 6KG"
-            }
-        }
-    }
+    # 4. Dynamic Dashboard Data Export (Computed Live from DATA/*.csv)
+    dashboard_data = build_live_dashboard_data(content)
 
     for d_path in [
         os.path.join(OUTPUT_DIR, "dashboard_data.json"),
@@ -651,6 +574,143 @@ def export():
 
     # 5. Cross-Platform Date-Wise Recent Logs Export (Last 7 Sessions)
     export_recent_logs()
+
+def build_live_dashboard_data(next_workout_content):
+    import csv
+    from datetime import datetime
+    from collections import defaultdict
+
+    data_dir = os.path.join(BASE_DIR, "DATA")
+    with open(os.path.join(data_dir, "workouts.csv"), "r", encoding="utf-8") as f:
+        workouts = list(csv.DictReader(f))
+    with open(os.path.join(data_dir, "workout_sets.csv"), "r", encoding="utf-8") as f:
+        sets = list(csv.DictReader(f))
+    with open(os.path.join(data_dir, "exercise_catalog.csv"), "r", encoding="utf-8") as f:
+        catalog = {r["exercise_id"]: r for r in csv.DictReader(f)}
+
+    w_by_id = {w["workout_id"]: w for w in workouts}
+    today = datetime.now().date()
+    sessions_14d = sum(1 for w in workouts if (today - datetime.strptime(w["date"], "%Y-%m-%d").date()).days <= 14)
+
+    pr_workouts = {s["workout_id"] for s in sets if s.get("is_pr") == "1"}
+    overload_pct = (len(pr_workouts) / len(workouts) * 100.0) if workouts else 0.0
+
+    # 14-day muscle volume averaged per week
+    m_14d = defaultdict(int)
+    ex_by_date = defaultdict(lambda: defaultdict(list))
+    for s in sets:
+        if s["set_type"] == "W":
+            continue
+        w = w_by_id.get(s["workout_id"], {})
+        d_str = w.get("date", "")
+        if not d_str:
+            continue
+        d_obj = datetime.strptime(d_str, "%Y-%m-%d").date()
+        eid = s["exercise_id"]
+        load = float(s["load"] or 0)
+        reps = int(s["reps"] or 0)
+        ex_by_date[eid][d_str].append((load, reps, s["set_type"]))
+        prim = catalog.get(eid, {}).get("primary_muscle", "Other")
+        if (today - d_obj).days <= 14:
+            m_14d[prim] += 1
+
+    def muscle_status(avg_wk, lo):
+        if avg_wk >= lo:
+            return "Optimal Volume"
+        if avg_wk > 0:
+            return "Under-Dosed (Freq Gap)"
+        return "Needs Session"
+
+    chest_wk = round((m_14d["Chest"] + m_14d["Upper Chest"]) / 2.0, 1)
+    back_wk = round((m_14d["Lats"] + m_14d["Upper Back"] + m_14d["Rear Delts"]) / 2.0, 1)
+    lat_wk = round(m_14d["Lateral Delts"] / 2.0, 1)
+    tri_wk = round(m_14d["Triceps"] / 2.0, 1)
+    bi_wk = round(m_14d["Biceps"] / 2.0, 1)
+    leg_wk = round((m_14d["Quads"] + m_14d["Hamstrings"] + m_14d["Calves"]) / 2.0, 1)
+
+    muscle_progress = [
+        {"muscle": "Chest (Upper + Mid)", "weekly_sets": chest_wk, "target_range": "10–14 sets", "status": muscle_status(chest_wk, 10), "priority": "High (Upper Chest Shelf)"},
+        {"muscle": "Back & Rear Delts", "weekly_sets": back_wk, "target_range": "12–16 sets", "status": muscle_status(back_wk, 12), "priority": "High (V-Taper Width)"},
+        {"muscle": "Lateral Delts", "weekly_sets": lat_wk, "target_range": "12–16 sets", "status": muscle_status(lat_wk, 12), "priority": "Tier 1 (#1 Width Priority)"},
+        {"muscle": "Triceps", "weekly_sets": tri_wk, "target_range": "8–12 sets", "status": muscle_status(tri_wk, 8), "priority": "Tier 1 (Long-Head Mass)"},
+        {"muscle": "Biceps", "weekly_sets": bi_wk, "target_range": "8–12 sets", "status": muscle_status(bi_wk, 8), "priority": "Tier 1 (Peak & Brachialis)"},
+        {"muscle": "Quads, Hams & Calves", "weekly_sets": leg_wk, "target_range": "6–10 sets", "status": muscle_status(leg_wk, 6), "priority": "Anti-APT Base (0% Glutes)"},
+        {"muscle": "Glutes", "weekly_sets": 0, "target_range": "0 sets", "status": "Intentionally Deprioritized", "priority": "Locked (Anti-APT Guardrail)"}
+    ]
+
+    tracked = [
+        ("INCLINE_DB_PRESS", "Incline Dumbbell Press", "kg/hand", "Beat 22.5kg × 6 (chase Oct 19 22.5×10 PR)"),
+        ("LAT_PULLDOWN", "Lat Pulldown (Neutral/Close)", "kg", "50.0 kg × 8+ reps (beat Nov 21 50×7)"),
+        ("SEATED_CABLE_ROW", "Seated Cable Row (V-Bar)", "kg", "65.0 kg × 12, 12, 12 (clear 3×12 ceiling)"),
+        ("SMITH_BENCH", "Smith Machine Bench Press", "kg", "47.5 kg × 10 PR — audit chest touch & tempo"),
+        ("OVERHEAD_TRICEPS_EXT", "Overhead Cable Triceps Ext", "kg", "Test 25.0 kg top-set (avoid 0-RIR Set 1 burnout)"),
+        ("DB_LATERAL_RAISE", "Dumbbell Lateral Raise", "kg/hand", "5.0 kg × 15, 13, 12 → 2.5 kg drop (NO 6 kg DB)")
+    ]
+    trajectories = {}
+    bottlenecks = []
+
+    for eid, disp, unit, next_t in tracked:
+        dates = sorted(ex_by_date[eid].keys())[-6:]
+        hist_list = []
+        all_pts = [(l, r) for d in ex_by_date[eid] for l, r, _ in ex_by_date[eid][d]]
+        best_l = max((l for l, _ in all_pts), default=0.0)
+        best_r = max((r for l, r in all_pts if l == best_l), default=0)
+        for d in dates:
+            pts = ex_by_date[eid][d]
+            top_l, top_r, _ = max(pts, key=lambda x: (x[0], x[1]))
+            all_s = ", ".join(f"{l:g}kg×{r}" for l, r, _ in pts)
+            hist_list.append({"date": d, "top_load": top_l, "top_reps": top_r, "all_sets": all_s})
+
+        if hist_list:
+            cur_l, cur_r = hist_list[-1]["top_load"], hist_list[-1]["top_reps"]
+            if cur_l == best_l and cur_r == best_r:
+                verdict = f"AT PEAK ({best_l:g}kg × {best_r})"
+            else:
+                verdict = f"BELOW PEAK ({cur_l:g}kg×{cur_r} vs best {best_l:g}kg×{best_r})"
+                bottlenecks.append(f"<strong>{disp}</strong>: Below peak ({cur_l:g}kg×{cur_r} vs {best_l:g}kg×{best_r}) — {next_t}")
+        else:
+            verdict = "NO HISTORY"
+
+        trajectories[eid] = {
+            "name": disp,
+            "unit": unit,
+            "history": hist_list,
+            "next_target": next_t,
+            "progression_verdict": verdict
+        }
+
+    # Check biometrics & nutrition staleness
+    bm_path = os.path.join(data_dir, "body_metrics.csv")
+    nu_path = os.path.join(data_dir, "nutrition.csv")
+    if os.path.exists(bm_path):
+        with open(bm_path, "r", encoding="utf-8") as f:
+            bms = list(csv.DictReader(f))
+        if bms:
+            bm_days = (today - datetime.strptime(bms[-1]["date"], "%Y-%m-%d").date()).days
+            if bm_days > 7:
+                bottlenecks.insert(0, f"<strong>Stale Body Weight ({bm_days}d gap)</strong>: Last weigh-in {bms[-1]['date']} ({bms[-1]['weight_kg']}kg) — log morning weight.")
+    if os.path.exists(nu_path):
+        with open(nu_path, "r", encoding="utf-8") as f:
+            nus = list(csv.DictReader(f))
+        if nus:
+            nu_days = (today - datetime.strptime(nus[-1]["date"], "%Y-%m-%d").date()).days
+            if nu_days > 7:
+                bottlenecks.insert(0, f"<strong>Stale Nutrition ({nu_days}d gap)</strong>: Last food log {nus[-1]['date']} — track calories & 145g+ protein.")
+
+    return {
+        "success": True,
+        "next_workout_markdown": next_workout_content,
+        "trend_summary": {
+            "overload_rate": f"{overload_pct:.1f}%",
+            "overload_summary": f"{len(pr_workouts)} of {len(workouts)} sessions set verified PRs ({sessions_14d} sessions in last 14d)",
+            "current_phase": "Dynamic Recomp & V-Taper",
+            "weekly_volume": f"{round(sessions_14d / 2.0, 1)} sessions/wk (14d rolling)"
+        },
+        "bottlenecks": bottlenecks[:5],
+        "muscle_progress": muscle_progress,
+        "exercise_trajectories": trajectories
+    }
+
 
 def export_recent_logs():
     logs_pattern = os.path.join(BASE_DIR, "WORKOUT_LOGS", "**", "*.md")

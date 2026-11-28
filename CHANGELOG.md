@@ -1,4 +1,9 @@
 ### [2026-11-28 - Update 2.0] - Dynamic Push Ingestion (PRs), Triceps Feedback & Dynamic Pull Synthesis
+- **Clinical Diagnostics Engine & Live Mobile Progress Dashboard**:
+  - Added `DATA/daily_checkin.csv` for sleep, stress, energy, bodyweight, nutrition, and life-context tracking.
+  - Upgraded `scripts/coach_brief_context.py` with automated clinical flags: training cadence (`7d/14d/30d`), stale biometrics/nutrition gaps (`48d+`), stagnation/below-peak alerts (`INCLINE_DB_PRESS`, `LAT_PULLDOWN`, `EZ_BAR_CURL`), >25% suspicious form-audit jumps (`SMITH_BENCH`, `LEG_EXTENSION`, `DEADBUG`), and >40% intra-session fatigue crashes (`OVERHEAD_TRICEPS_EXT`, `PEC_DECK_FLY`).
+  - Replaced frozen October 10 hardcoded Progress tab data in `scripts/export_mobile.py`, `docs/index.html`, `docs/app.js`, and `bridge/web/` with live CSV-computed `dashboard_data.json` analytics.
+  - Updated `.agents/skills/workout-analysis/SKILL.md` to require addressing every clinical flag objectively.
 - **Dynamic Push Ingestion (`W-20261128-01`)**:
   - Ingested 21 sets in 76m 01s from mobile buffer (`WORKOUT_LOGS/incoming_raw_log.txt`).
   - Smashed **Smith Machine Bench Press All-Time PR**: **47.5 kg × 10 reps [PR, +4 reps!]** and **42.5 kg × 10 reps [PR]**, validating interleaved Cable Lateral Raises before flat pressing.

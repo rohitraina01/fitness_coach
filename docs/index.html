@@ -325,30 +325,22 @@
       <!-- Trend Summary Cards -->
       <div class="trend-summary-grid">
         <div class="trend-card highlight">
-          <span class="trend-label">OVERLOAD RATE</span>
-          <span class="trend-value" id="trendOverloadRate">85.7%</span>
-          <span class="trend-sub">6 of 7 recorded sessions progressed</span>
+          <span class="trend-label">PR SESSION RATE</span>
+          <span class="trend-value" id="trendOverloadRate">--</span>
+          <span class="trend-sub" id="trendOverloadSub">Loading CSV history...</span>
         </div>
         <div class="trend-card">
-          <span class="trend-label">CURRENT PHASE</span>
-          <span class="trend-value small">Hypertrophy + APT Fix</span>
-          <span class="trend-sub">5-Day Split Adherence: 100%</span>
+          <span class="trend-label">CURRENT CADENCE</span>
+          <span class="trend-value small" id="trendPhaseVal">Dynamic Recomp</span>
+          <span class="trend-sub" id="trendWeeklyVol">Loading 14d cadence...</span>
         </div>
       </div>
 
       <!-- Actionable Bottlenecks Card -->
       <div class="bottleneck-card">
-        <div class="bn-title">⚡ Immediate Overload Targets</div>
+        <div class="bn-title">⚡ Live Clinical Flags &amp; Bottlenecks</div>
         <div class="bn-list" id="bottleneckList">
-          <div class="bn-item">
-            <strong>Incline DB Press (20kg)</strong>: Hit 3x10 ceiling ➔ Increase to 22.5kg next Push!
-          </div>
-          <div class="bn-item">
-            <strong>Lat Pulldown (50kg)</strong>: Hit 8 reps ➔ Drive to 10 reps before moving pin!
-          </div>
-          <div class="bn-item">
-            <strong>DB Lateral Raise (5kg)</strong>: Hit 4x15 ➔ Micro-jump to 6kg or slow eccentric!
-          </div>
+          <div class="bn-item">Loading live diagnostics from CSVs...</div>
         </div>
       </div>
 
@@ -360,8 +352,9 @@
         <div class="exercise-selector-chips" id="exerciseChips">
           <button class="ex-chip active" data-eid="INCLINE_DB_PRESS">Incline DB</button>
           <button class="ex-chip" data-eid="LAT_PULLDOWN">Lat Pulldown</button>
-          <button class="ex-chip" data-eid="FLAT_BB_BENCH">BB Bench</button>
-          <button class="ex-chip" data-eid="TRICEPS_PUSHDOWN">Triceps Push</button>
+          <button class="ex-chip" data-eid="SEATED_CABLE_ROW">Cable Row</button>
+          <button class="ex-chip" data-eid="SMITH_BENCH">Smith Bench</button>
+          <button class="ex-chip" data-eid="OVERHEAD_TRICEPS_EXT">OH Triceps</button>
           <button class="ex-chip" data-eid="DB_LATERAL_RAISE">Lateral Raise</button>
         </div>
 
