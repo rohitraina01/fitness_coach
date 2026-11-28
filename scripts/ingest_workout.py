@@ -434,7 +434,9 @@ def ingest_from_buffer(extra_notes=""):
         with open(next_workout_path, "r", encoding="utf-8") as f:
             nw_text = f.read().upper()
 
-    if "pull" in session_type.lower():
+    if "dynamic" in nw_text and session_type.lower() in nw_text.lower():
+        session_name = f"Dynamic {session_type} Session"
+    elif "pull" in session_type.lower():
         if "b" in declared_name.lower() or "PULL B" in nw_text:
             session_name = "Day 7: Pull B"
         else:

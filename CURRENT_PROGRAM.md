@@ -22,7 +22,7 @@ Before prescribing `CURRENT_NEXT_WORKOUT.md`, the coach executes `python scripts
 4. **Tier-1 Aesthetic Priority Allocation (`GOALS.md`)**:
    - **Lateral Delts (Tier 1 — 12–16 sets/wk)**: Must be hit from **both** lengthened (Cable) and shortened (DB) profiles on Push days when training frequency is < 4–5x/week.
    - **Lats & Upper Back (Tier 1 — 12–16 sets/wk)**: Vertical pull + horizontal row with wrist straps mandatory; Rear Delts placed *before* heavy rows to prevent post-row shoulder burn.
-   - **Arms — Biceps & Triceps (Tier 1 — 12–14 sets/wk)**: Prioritize stretch-mediated growth (**Overhead Cable Triceps Extension** for long head; **EZ-Bar + Hammer Curl** for peak/brachialis).
+   - **Arms — Biceps & Triceps (Tier 1 — 12–14 sets/wk)**: Prioritize stretch-mediated growth (**Overhead Cable Triceps Extension** for long head) paired with a lockout finisher (**Cable Triceps Pushdown** 2 sets when Push frequency < 2x/wk) without multi-step triple dropsets; pair **EZ-Bar + Hammer Curl** (interleaved) for biceps peak & brachialis.
    - **Upper Chest (Tier 1 — 10–12 sets/wk)**: 30° Incline DB Press anchor; avoid flat-press overlap unless sternal chest is lagging or rested > 14 days.
    - **Anti-APT Core & Hamstrings (Tier 2 — 8–10 sets/wk)**: Dorsiflexed Leg Curls + Lumbar-Glued Floor Crunch & Deadbug + Hip Flexor Stretch. **0% glutes**.
 

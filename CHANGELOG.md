@@ -1,3 +1,16 @@
+### [2026-11-28 - Update 2.0] - Dynamic Push Ingestion (PRs), Triceps Feedback & Dynamic Pull Synthesis
+- **Dynamic Push Ingestion (`W-20261128-01`)**:
+  - Ingested 21 sets in 76m 01s from mobile buffer (`WORKOUT_LOGS/incoming_raw_log.txt`).
+  - Smashed **Smith Machine Bench Press All-Time PR**: **47.5 kg × 10 reps [PR, +4 reps!]** and **42.5 kg × 10 reps [PR]**, validating interleaved Cable Lateral Raises before flat pressing.
+  - Smashed **Overhead Cable Triceps Extension All-Time Rep PR**: **20.0 kg × 12 reps [PR]** on Set 1 (clearing the 12-rep ceiling), followed by 5 and 4 reps + 15 kg/10 kg dropsets.
+  - Hit **Cable Lateral Raise Volume Density PR**: 2.5 kg × 12, 15, 12 (39 reps vs. 36 on Nov 14).
+  - Flagged 76m overrun (+21m over cap) caused by 5 unprescribed extra sets/dropsets; noted trainee feedback requesting 2 distinct triceps exercises on future Push sessions (updated `CURRENT_PROGRAM.md` to split Overhead Ext + Pushdown inside 16–17 sets).
+  - Updated `scripts/ingest_workout.py` to label dynamic sessions accurately (`Dynamic Push/Pull Session`).
+- **Dynamic Pull Session Engineered (`CURRENT_NEXT_WORKOUT.md`)**:
+  - Synthesized from `scripts/coach_brief_context.py` (Pull rested 7d; Push 0d; Legs 1d): **Lat Pulldown → Reverse Pec Deck (fresh before rows) → Seated Cable Row → EZ-Bar Curl → Bench-Braced One-Arm DB Row → DB Hammer Curl** (17 sets, Rule 10 interleaved).
+
+---
+
 ### [2026-11-28 - Update 1.9] - Legs & Core Ingestion, Equipment Calibration & Mobile MMC/Stretch Fixes
 - **Legs & Core Ingestion (`W-20261127-01`)**:
   - Ingested 18 resistance sets (+ 4 hip flexor stretch holds) in 54m 11s from mobile buffer (`WORKOUT_LOGS/incoming_raw_log.txt`). Total volume: **2,422 kg**.

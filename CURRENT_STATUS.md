@@ -1,7 +1,7 @@
 # CURRENT SYSTEM STATUS & OPERATIONAL SNAPSHOT
 
-*Last Refreshed: 2026-11-28*  
-*Active System Version: 1.6 (Legs & Core Ingested, Verified & Queue Unlocked to Day 1: Push A Cycle 3)*  
+*Last Refreshed: 2026-11-28 (Evening)*  
+*Active System Version: 2.0 (Nov 28 Dynamic Push Ingested & Dynamic Pull Engineered)*  
 *Authoritative Record: Local Markdown, CSV databases, and Excel analytics dashboard*
 
 ---
@@ -25,7 +25,14 @@
 ---
 
 ## 3. TRAINING PERFORMANCE & OVERLOAD TRAJECTORY
-All 17 historical workouts (319 total sets) are now fully imported and verified:
+All 18 historical workouts (340 total sets) are now fully imported and verified:
+- **Dynamic Push PRs (Nov 28 - W-20261128-01)**: 21 sets in 76m 01s!
+  - **Smith Machine Bench Press**: **47.5 kg × 10 reps [ALL-TIME PR, +4 reps!]**, **42.5 kg × 10 reps [PR]**, 42.5 kg × 5.
+  - **Overhead Cable Triceps Extension**: **20.0 kg × 12 reps [ALL-TIME REP PR!]**, 20.0 kg × 5, 20.0 kg × 4 → Dropsets 15.0 kg × 3 → 10.0 kg × 3.
+  - **Cable Lateral Raise**: **2.5 kg × 12, 15, 12 (39 total reps)** (+3 reps vs. Nov 14).
+  - **Incline Dumbbell Press**: **22.5 kg × 6, 22.5 kg × 6, 20.0 kg × 10**.
+  - **Dumbbell Lateral Raise**: **5.0 kg × 15, 11, 8 → Drop Set 2.5 kg × 8**.
+  - **Pec Deck Machine Fly**: **35.0 kg × 11, 5, 25.0 kg × 6**.
 - **Legs & Core Double-Progression PR (Nov 27 - W-20261127-01)**: 18 resistance sets + 4 stretch holds in 54m 11s! Volume: **2,422 kg**!
   - **Leg Extension Machine**: **12.0 kg × 12 reps [PR], 10 reps, 7 reps (29 total reps @ 12.0 kg)** — massive leap from Oct 21's 12.0 kg × 5, 7.5 kg × 11, 9!
   - **Leg Press (Narrow / Mid-Low Stance)**: **54.0 kg × 12, 12, 12 reps** (Matched Oct 21 PR across all 3 sets under post-cricket fatigue; 0% glute recruitment).
@@ -64,16 +71,16 @@ All 17 historical workouts (319 total sets) are now fully imported and verified:
 ---
 
 ## 4. IMMEDIATE NEXT SESSION
-- **Scheduled Session**: **DYNAMIC PUSH SESSION (14-DAY RECOVERY • INTERLEAVED UPPER CHEST, DUAL LATERALS & LONG-HEAD TRICEPS)**
+- **Scheduled Session**: **DYNAMIC PULL SESSION (7-DAY RECOVERY • LAT WIDTH, FRESH REAR DELTS & ARM THICKNESS)**
 - **Target Date**: Immediate / Next Gym Day
-- **Autoregulation Rationale**: Synthesized in real time from `coach_brief_context.py`: Push musculature has rested 14 days (Pull 7d, Legs 1d). Interleaves Lateral Delts & Overhead Triceps between every chest lift so zero chest sets stack back-to-back, includes layoff feeler sets (`17.5 kg × 4` on Incline DB; `32.5 kg × 5` on Smith Bench after 40d gap), and prioritizes stretch-mediated Overhead Cable Triceps Extension over a rigid Push A template.
-- **Focus Movements & Explicit Targets (16 Working Sets + 1 Drop Set)**:
-  1. **Incline Dumbbell Bench Press (30°)**: 3 sets × 6–10 / 8–12 reps @ **22.5 kg top-set / 20.0 kg back-off (per hand)** (Warm-up: 12.5×10, **17.5×4 feeler**).
-  2. **Cable Lateral Raise**: 3 sets × 12–15 reps @ **2.5 kg pin** (Lengthened stretch + chest/triceps active recovery).
-  3. **Smith Machine Bench Press (Flat)**: 2 sets × 6–8 reps @ **42.5 kg – 47.5 kg total** (Mandatory **32.5×5 feeler** after 40d gap).
-  4. **Overhead Cable Triceps Extension**: 3 sets × 8–12 reps @ **20.0 kg pin** (Long-head stretch priority; beat Nov 14's 10, 8, 7).
-  5. **Dumbbell Lateral Raise (+ Set 3 Drop Set)**: 3 sets × 12–15 reps @ **5.0 kg per hand** → drop to **2.5 kg**.
-  6. **Pec Deck Machine Fly**: 2 sets × 10–12 reps @ **35.0 kg pin** (Refreshed chest finisher).
+- **Autoregulation Rationale**: Synthesized from `coach_brief_context.py`: Chest, delts, and triceps are fatigued from Nov 28 (`2/10`). Pulling musculature (Lats, Upper Back, Rear Delts, Biceps) has rested **7 full days since Nov 21** (`10/10` Freshness). Rule 9 shows 1 consecutive upper session (`Push Nov 28`); after this Pull session, Legs & Core becomes mandatory.
+- **Focus Movements & Explicit Targets (17 Working Sets, Rule 10 Interleaved)**:
+  1. **Close-Grip / Neutral Lat Pulldown**: 3 sets × 7–10 reps @ **50.0 kg top-set / 45.0 kg back-off** *(Warm-up: 30 kg × 10 + 15 kg Straight-Arm Pulldown × 12)*.
+  2. **Reverse Pec Deck (Rear Delt Fly)**: 3 sets × 12–15 reps @ **17.5 kg pin** *(Placed #2 fresh before heavy rows to prevent rear/side delt burn)*.
+  3. **Seated Cable Row (V-Bar, Elbows 30°–45°)**: 3 sets × 10–12 reps @ **65.0 kg pin** *(Chase 12, 12, 12 to clear 65 kg ceiling over Nov 21's 12, 12, 10)*.
+  4. **EZ-Bar Bicep Curl**: 3 sets × 8–12 reps @ **20.0 kg bar** *(Gives lats/mid-back recovery before DB rows)*.
+  5. **Bench-Braced One-Arm DB Row**: 3 sets × 10–12 reps @ **12.5 kg per hand** *(Chase 12, 12, 11+ over Nov 21's 12, 10, 10)*.
+  6. **Dumbbell Hammer Curl**: 2 sets × 8–12 reps @ **7.5 kg / 5.0 kg per hand** *(Refreshed after DB rows—no back-to-back curl crash)*.
 - **Blueprint Location**: [CURRENT_NEXT_WORKOUT.md](file:///d:/Workspace/fitness_coach/CURRENT_NEXT_WORKOUT.md) & [next_workout.html](file:///d:/Workspace/fitness_coach/OUTPUTS/mobile/next_workout.html)
 
 ---

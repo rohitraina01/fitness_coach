@@ -1,100 +1,95 @@
-# NEXT WORKOUT: DYNAMIC PUSH SESSION (14-DAY RECOVERY • INTERLEAVED UPPER CHEST, DUAL LATERALS & LONG-HEAD TRICEPS)
+# NEXT WORKOUT: DYNAMIC PULL SESSION (7-DAY RECOVERY • INTERLEAVED LATS, FRESH REAR DELTS & ARMS)
 
 *Status: READY FOR EXECUTION*  
-*Updated: 2026-11-28 17:30:00*  
+*Updated: 2026-11-28 19:50:00*  
 *Estimated Duration: 50–55 minutes*  
-*Pre-Workout Note: Dynamically synthesized from live telemetry (Push rested 14d, Pull 7d, Legs 1d). Interleaves Lateral Delts & Overhead Triceps between every chest movement so zero chest sets stack back-to-back, includes feeler sets for >14d layoffs, and prioritizes stretch-mediated long-head triceps.*
+*Pre-Workout Note: Dynamically synthesized from live telemetry (Pull rested 7d since Nov 21; Push fatigued 0d; Legs recovering 1d). Places Rear Delts fresh before heavy rows to eliminate side/rear-delt burn, separates EZ-Bar & Hammer Curls so brachialis stays strong, and caps volume at 17 working sets.*
 
 ---
 
 ## COACHING BRIEFING & PROTOCOLS
 
-### 1. Real-Time Synthesis Rationale (Why These 6 Exercises Today)
-- **Zero Back-to-Back Chest Stacking**: Every chest movement (`Incline DB` → `Smith Bench` → `Pec Deck`) is separated by Lateral Raises and Overhead Triceps so pecs clear local fatigue instead of crashing like Oct 19 (-45% Pec Deck drop).
-- **Dual-Profile Lateral Delts (Tier-1 Priority)**: Since Push frequency has averaged once every 14 days, both **Cable Lateral Raise** (lengthened bottom stretch) and **DB Lateral Raise** (shortened top peak + drop set) are included for 6+1 sets.
-- **Long-Head Triceps Priority**: Replaces Pushdowns with **Overhead Cable Triceps Extension** (your hottest Nov 14 PR at 20 kg × 10, 8, 7) because overhead stretch drives ~2/3 of triceps mass when pressing frequency is low.
-- **Layoff Feeler Guardrail**: Incline DB (14d gap) requires a **17.5 kg × 4** feeler set; Smith Bench (40d gap) requires a **32.5 kg × 5** feeler set before working weights.
+### 1. Real-Time Synthesis Rationale (Why This Exact Order Today)
+- **Rear Delts Fresh Before Heavy Rows**: On Nov 21, heavy 65 kg rows left your rear/side delts burning before you even reached Reverse Pec Deck (`12, 8, 7`). Placing **Reverse Pec Deck (#2)** *before* **Seated Cable Row (#3)** and **One-Arm DB Row (#5)** keeps posterior delts strong and gives your lats active recovery after Lat Pulldowns.
+- **Separated Bicep Curls (No Back-to-Back Arm Burnout)**: On Nov 21, supersetting Hammer Curls immediately after EZ-Bar Curls crushed your Hammer Curl strength (`7.5×7, 5×7, 5×6`). Putting **Bench-Braced One-Arm DB Row (#5)** between **EZ-Bar Curl (#4)** and **Hammer Curl (#6)** lets your biceps/forearms recover cleanly.
+- **Lifting Wrist Straps Mandatory**: Lock straps onto **#1 Lat Pulldown**, **#3 Seated Cable Row**, and **#5 DB Row** so grip fatigue never caps your back overload.
 
-### 2. Equipment & Intensity Guardrails
-- **NO 6.0 kg DB in Gym**: Rack jumps 5.0 kg → 7.0 kg (+40%). Stay strictly on **5.0 kg DBs** for DB Lateral Raises (12–15+ reps, 2s negative) + Set 3 drop set to **2.5 kg**.
-- **+5.0 kg Cable Stack Increments**: Stay on **20.0 kg** on Overhead Triceps Ext until you conquer 12+ reps across sets.
-- **RIR Standards**: Stop compounds (Incline DB, Smith Bench) at **1–2 RIR**. Push isolations (Cable/DB Lateral Raise, Overhead Ext, Pec Deck) to **0–1 RIR**.
-
-### 3. Gym Duration Guardrail: 50–55 Minutes Max
-- **16 Working Sets Total**: Rest **150 sec** on Incline DB & Smith Bench, **60–90 sec** on Lateral Raises, Overhead Triceps, and Pec Deck.
+### 2. Biomechanical & Duration Guardrails
+- **Row Anti-Side-Delt Fix**: Tuck elbows **30°–45°** toward your ribcage (never flare to 75°–90°) and pull toward your **waistband / hip pocket**, NOT up toward your chest or armpits. Keep shoulders depressed away from your ears.
+- **Duration Cap (50–55 Minutes Max)**: **17 Working Sets Total**. Do **NOT** add extra 3-step dropsets or extra junk sets—stick to the prescribed set counts so session quality stays razor sharp (unlike Nov 28's 76m overrun).
 
 ---
 
 ## WORKOUT BLUEPRINT & EXERCISE TARGETS
 
-### 1. Incline Dumbbell Bench Press (30° Bench)
-- **Order Rationale**: **#1 Clavicular Upper-Chest Anchor.** Executed first while CNS and front delts are 100% fresh after 14 days rest.
-- **Working Sets**: **3 sets x 6–10 (Set 1) / 8–12 (Sets 2–3) reps** | Rest: 150 sec | Target RIR: **1–2**
-- **Target Weight**: **22.5 kg top-set / 20.0 kg back-off (per hand)**
-  - *Mandatory Warm-Up Ramp*: 12.5 kg × 10 reps, then **17.5 kg × 4 feeler reps** (wakes up CNS before 22.5 kg).
-  - *Main Target*: Set 1 @ **22.5 kg × 8–10 reps** (beat Nov 14's 6 reps); Sets 2–3 @ **20.0 kg × 10–12 reps**.
-  - *Stretch Target*: 22.5 kg × 10 reps on Set 1 + 22.5 kg × 8–9 reps on Set 2 (matching Oct 19 PR).
-- **Gym Floor Swap Option**: If adjustable benches are full, start with **Smith Machine Bench Press** (#3) or use **Incline Machine Chest Press** (35.0–45.0 kg).
-- **Form Cue**: Set bench strictly to **30° (second notch)**—never 45°. Tuck elbows **45°–60°** from torso, lower DBs to outer upper-chest stretch for 2 seconds, drive up smoothly without clacking weights at top.
-- **Mind-Muscle Cue**: Pin shoulder blades **down and back into the bench** before unracking. Think about sweeping your biceps inward across your collarbone shelf rather than pushing your hands away.
+### 1. Lat Pulldown (Close / Neutral Grip)
+- **Order Rationale**: **#1 Vertical Sagittal Lat Width Anchor.** Executed first while lats are 100% fresh after 7 days rest.
+- **Working Sets**: **3 sets x 7–10 reps** | Rest: 120–150 sec | Target RIR: **1–2**
+- **Target Weight**: **50.0 kg top-set / 45.0 kg back-off pin**
+  - *Warm-Up Ramp*: 30.0 kg × 10 reps (plus optional 15.0 kg × 12 Straight-Arm Cable Pulldown primer to wake up lat mind-muscle connection).
+  - *Main Target*: Set 1 @ **50.0 kg × 8–9 reps** (beat Nov 21's 7 reps [PR]); Sets 2–3 @ **45.0 kg × 8–10 reps** (beat Nov 21's 7, 7).
+  - *Stretch Target*: 50.0 kg × 9, 8 reps on Sets 1–2; 45.0 kg × 10 reps on Set 3.
+- **Gym Floor Swap Option**: If Lat Pulldown stack is busy, perform **Pull-Ups (Bodyweight)** for 3 sets × 4–6 reps (using straps if needed) or **Single-Arm Cable Lat Pulldown** @ 12.5 kg.
+- **Form Cue**: Lock thighs tightly under pad, attach lifting straps, lean torso back only ~10°–15°. Pull bar/V-handle straight down to **upper chest / collarbone**, pause 1 second, and control a full 2-second stretch at the top without shrugging shoulders at lockout.
+- **Mind-Muscle Cue**: Treat your hands as dead hooks—drive your **elbows straight down toward your front hip pockets** as if tucking them into your ribs.
 
 ---
 
-### 2. Cable Lateral Raise
-- **Order Rationale**: **#2 Lengthened-Range Lateral Delt Priority & Active Chest Recovery.** Gives pecs/triceps 6–8 minutes of metabolic clearance before Smith Bench while loading the medial delt in the bottom stretch.
+### 2. Reverse Pec Deck (Rear Delt Fly)
+- **Order Rationale**: **#2 Pre-Row Posterior Delt Isolation & Active Lat Recovery.** Hits rear delts fresh while giving lats 6–7 minutes of clearance before heavy horizontal rowing.
 - **Working Sets**: **3 sets x 12–15 reps** | Rest: 60–90 sec | Target RIR: **0–1**
-- **Target Weight**: **2.5 kg pin (Master 3 × 15 before jumping to 5.0 kg)**
-  - *Main Target*: 2.5 kg × 14, 13, 12+ reps per arm (beat Nov 14's 3×12; chase Oct 16's 16-rep PR).
-  - *Stretch Target*: 2.5 kg × 15, 15, 15 reps with strict 2-second eccentric return.
-- **Gym Floor Swap Option**: If cable stack is occupied, swap order with **Smith Machine Bench Press** (#3) or perform single-arm **Leaning DB Lateral Raise** (5.0 kg DB).
-- **Form Cue**: Set pulley to **wrist/hip height**, cable crossing in front of thighs (or behind back). Stand tall, hold upright support lightly with non-working hand, sweep arm out in the scapular plane (15° forward) to shoulder height, and control a 2-second negative without letting the weight stack clank.
-- **Mind-Muscle Cue**: Depress your shoulder blade **down into your back pocket** before every rep. Think about dragging your **wrist/knuckles toward the opposite wall**, keeping your pinky level with your thumb.
+- **Target Weight**: **17.5 kg pin (Fallback: 15.0 kg pin)**
+  - *Main Target*: 17.5 kg × 12, 10, 9+ reps (beat Nov 21's 12, 8, 7).
+  - *Stretch Target*: 17.5 kg × 12, 12, 11 reps (matching Nov 7 all-time best).
+- **Gym Floor Swap Option**: If Reverse Pec Deck is occupied, perform **Cable Face Pulls** (high pulley, rope attachment) at 15.0–20.0 kg for 3 × 12–15 reps.
+- **Form Cue**: Adjust seat so handles sit aligned with **mid-shoulder height**. Keep chest lightly against the pad, arms nearly straight with a soft micro-bend, and sweep handles outward in a wide arc—stop before shoulder blades pinch together into the mid-traps.
+- **Mind-Muscle Cue**: Push your **knuckles outward toward the opposite side walls** rather than pulling backward. Feel pure burn on the back cap of your shoulder.
 
 ---
 
-### 3. Smith Machine Bench Press (Flat)
-- **Order Rationale**: **#3 Refreshed Sternal Chest Mechanical Tension.** Re-establishes flat pressing strength after a 40-day layoff while pecs and triceps are cleared of incline-press fatigue.
-- **Working Sets**: **2 sets x 6–8 reps** | Rest: 150 sec | Target RIR: **1–2**
-- **Target Weight**: **42.5 kg – 47.5 kg total (bar + plates)**
-  - *Mandatory Layoff Feeler*: **32.5 kg × 5 reps** (40 days since Oct 19—groove the bar path first).
-  - *Main Target*: Set 1 @ **47.5 kg × 6–7 reps** (matching Oct 19 PR); Set 2 @ **42.5 kg × 8–10 reps**.
-  - *Stretch Target*: 47.5 kg × 8, 7 reps across both working sets.
-- **Gym Floor Swap Option**: If Smith machine is taken, execute **Flat Barbell Bench Press** (37.5–42.5 kg) or **Seated Chest Press Machine** (40.0–45.0 kg) for 2 × 8–10 reps.
-- **Form Cue**: Align bench so the bar touches your **lower sternum / nipple line** at the bottom. Plant feet flat into the floor, keep chest proud, and lower under a 2-second controlled descent without bouncing off the chest.
-- **Mind-Muscle Cue**: Imagine trying to **bend the bar inward** and squeeze your elbows together across your lower chest as you press. Keep shoulders depressed away from your ears.
+### 3. Seated Cable Row (V-Bar Neutral Grip)
+- **Order Rationale**: **#3 Heavy Mid-Back Thickness & Rhomboid Density.** Refreshed after Reverse Pec Deck so you chase the 3 × 12 ceiling at 65.0 kg.
+- **Working Sets**: **3 sets x 10–12 reps** | Rest: 120 sec | Target RIR: **1–2**
+- **Target Weight**: **65.0 kg pin (Master 12, 12, 12 before testing 70.0 kg)**
+  - *Warm-Up Feeler*: 45.0 kg × 6 reps to lock in hip-pocket elbow groove.
+  - *Main Target*: 65.0 kg × **12, 12, 11–12 reps** (beat Nov 21's 12, 12, 10 = 34 reps).
+  - *Stretch Target*: 65.0 kg × 12, 12, 12 reps (36 total reps clears the ceiling!).
+- **Gym Floor Swap Option**: If Seated Cable Row is busy, execute **Chest-Supported Row Machine** (or **Single-Arm Cable Row** braced on bench at 20.0 kg) for 3 × 10–12.
+- **Form Cue**: Brace feet firmly, keep torso upright (no backward momentum swinging), attach straps. Let shoulder blades protract slightly forward under control for a stretch, then pull the V-bar smoothly into your **belly button / lower ribs** with **elbows tucked 30°–45°** to your sides.
+- **Mind-Muscle Cue**: Keep shoulders depressed **down away from your ears** (zero shrugging!) and lead strictly with your **elbow tips** straight back toward your waistband.
 
 ---
 
-### 4. Overhead Cable Triceps Extension
-- **Order Rationale**: **#4 Stretch-Mediated Long-Head Triceps Priority.** Placed before Pec Deck so chest recovers completely while you drive maximal growth in the triceps long head (~2/3 of upper-arm triceps mass).
+### 4. EZ-Bar Bicep Curl
+- **Order Rationale**: **#4 Bicep Peak & Mid-Session Lat Recovery.** Hits biceps fresh before DB Rows finish your back, giving lats 6–7 minutes to clear metabolites.
 - **Working Sets**: **3 sets x 8–12 reps** | Rest: 90 sec | Target RIR: **0–1**
-- **Target Weight**: **20.0 kg pin (Master 12+ reps before +5 kg jump to 25.0 kg)**
-  - *Main Target*: 20.0 kg × 11, 9, 8 reps (beat Nov 14's 10, 8, 7).
-  - *Stretch Target*: 20.0 kg × 12, 10, 9 reps with full behind-head stretch.
-- **Gym Floor Swap Option**: If overhead cable station is occupied, perform **Cable Triceps Pushdown** at 20.0 kg (3 × 12–15) or **Single-Arm Overhead DB Extension** (7.0–8.0 kg DB).
-- **Form Cue**: Set cable at chest/shoulder height, face away in a staggered split stance, lean torso slightly forward. Keep upper arms angled overhead and **freeze elbows in space**—allow forearms to fold all the way behind your head for a 1-second deep stretch before extending cleanly.
-- **Mind-Muscle Cue**: Feel the **back-underside of your upper arm (long head near the armpit)** stretch tight at the bottom of every rep, then drive your hands forward without flaring elbows outward.
+- **Target Weight**: **20.0 kg total bar**
+  - *Main Target*: 20.0 kg × **12, 10, 8+ reps** (beat Nov 21's 12, 8, 7).
+  - *Stretch Target*: 20.0 kg × 12, 10, 10 reps with strict 3-second eccentric lowering.
+- **Gym Floor Swap Option**: If EZ-Bar is taken, use **Standing Cable Bicep Curl** (straight bar @ 20.0 kg pin) for 3 × 10–12 reps.
+- **Form Cue**: Stand tall with glutes and abs lightly braced, **pin elbows rigidly against your sides** (do NOT let elbows swing forward or lower back arch). Curl smoothly to full peak flex and lower under a strict **3-second negative**.
+- **Mind-Muscle Cue**: Squeeze your **pinkies inward and slightly upward** at the top of the curl to light up the bicep peak.
 
 ---
 
-### 5. Dumbbell Lateral Raise (+ Set 3 Drop Set)
-- **Order Rationale**: **#5 Shortened-Range Lateral Delt Overload & Active Chest Breather.** Complements Cable Laterals by peaking tension at the top of the arc while giving chest extra recovery before Pec Deck.
-- **Working Sets**: **3 sets x 12–15 reps (Set 3 drops immediately to 2.5 kg x 10–15)** | Rest: 60–90 sec | Target RIR: **0–1**
-- **Target Weight**: **5.0 kg per hand (Drop set: 2.5 kg per hand)**
-  - *Main Target*: 5.0 kg × 15, 13, 12 reps → immediate Drop Set: 2.5 kg × 12+ reps.
-  - *Equipment Guardrail*: **NO 6.0 kg DB exists** and 7.0 kg (+40%) causes trap shrugging—earn overload via strict 2-second negatives and high-rep density at 5.0 kg.
-- **Gym Floor Swap Option**: If 5.0 kg DBs are taken, run 3 burnout sets on **Cable Lateral Raise** (2.5 kg) with a 1-second pause at peak abduction.
-- **Form Cue**: Lean torso forward ~10–15°. Raise arms in the **scapular plane (15°–30° forward of your sides)**, stopping strictly at **collarbone/shoulder height**. Zero torso swing or knee bounce.
-- **Mind-Muscle Cue**: **Pocket your shoulder blades down** before rep 1. Reach your **knuckles outward toward the far walls** (not upward toward the ceiling) and pull your elbows apart like stretching a tight elastic band.
+### 5. Bench-Braced One-Arm Dumbbell Row
+- **Order Rationale**: **#5 Unilateral Lower-Lat Stretch & Thickness.** Refreshed after EZ-Bar Curls with zero spinal shear.
+- **Working Sets**: **3 sets x 10–12 reps per arm** | Rest: 90 sec | Target RIR: **1–2**
+- **Target Weight**: **12.5 kg per hand (Earn 3 × 12 before stepping up to 15.0 kg)**
+  - *Main Target*: 12.5 kg × **12, 12, 11–12 reps** per arm (beat Nov 21's 12, 10, 10).
+  - *Stretch Target*: Set 1 @ **15.0 kg × 8–10 reps** if 12.5 kg feels light, Sets 2–3 @ 12.5 kg × 12.
+- **Gym Floor Swap Option**: If flat benches are full, use **Single-Arm Cable Lat Row** braced against the cable upright (15.0–20.0 kg pin) for 3 × 10–12 reps.
+- **Form Cue**: Plant non-working knee and hand firmly on a flat bench, back completely flat and parallel to the floor. Reach the dumbbell straight down for a gentle lat stretch, then row in an **arc back toward your hip pocket** (NOT straight up to your shoulder).
+- **Mind-Muscle Cue**: Imagine sweeping the dumbbell **back behind your hip bone** while keeping your shoulder blade tucked down—never shrug upward or twist your torso.
 
 ---
 
-### 6. Pec Deck Machine Fly
-- **Order Rationale**: **#6 Pure Pectoral Isolation & Peak Contraction Finisher.** Chest is refreshed after Overhead Triceps and DB Laterals so you finish with strong squeeze instead of post-bench rep collapse.
-- **Working Sets**: **2 sets x 10–12 reps** | Rest: 90 sec | Target RIR: **0–1**
-- **Target Weight**: **35.0 kg pin (Fallback: 30.0 kg pin)**
-  - *Main Target*: 35.0 kg × 12, 12 reps (consolidating Nov 14's 12, 11).
-  - *Stretch Target*: 35.0 kg × 13, 12 reps with a 1-second peak contraction pause on every rep.
-- **Gym Floor Swap Option**: If Pec Deck is busy, execute **Standing Cable Chest Fly** (set pulleys at shoulder height, 5.0–7.5 kg per side) for 2 × 12–15 reps.
-- **Form Cue**: Set seat height so handles align directly with **mid-chest**. Keep elbows softly bent at a fixed angle (do not turn the fly into a press). Control a **3-second eccentric stretch** back until handles align with torso, then sweep smoothly inward.
-- **Mind-Muscle Cue**: Lead the inward sweep with your **inner elbows and wrists together**, not your hands. Hold a hard **1-second squeeze** when knuckles meet in front of your sternum.
+### 6. Dumbbell Hammer Curl
+- **Order Rationale**: **#6 Refreshed Brachialis & Forearm Thickness Finisher.** Separated from EZ-Bar Curls by DB Rows so you can push heavier load with zero superset burnout.
+- **Working Sets**: **2 sets x 8–12 reps per arm** | Rest: 60–90 sec | Target RIR: **0–1**
+- **Target Weight**: **7.5 kg per hand (Fallback: 5.0 kg per hand)**
+  - *Main Target*: 7.5 kg × **10, 8+ reps** (beat Nov 21's 7.5×7, 5×7, 5×6).
+  - *Stretch Target*: 7.5 kg × 12, 10 reps with strict no-swing control.
+- **Gym Floor Swap Option**: If 7.5 kg DBs are missing, use **8.0 kg DBs** for 8–10 reps or **Rope Cable Hammer Curl** at 15.0 kg pin.
+- **Form Cue**: Neutral palms-facing-inward grip, elbows pinned tightly against ribcage. Curl cleanly toward your front shoulder without swinging torso or dropping elbows forward; lower for 2 seconds.
+- **Mind-Muscle Cue**: Squeeze the **outer-side ridge between your bicep and forearm (brachialis/brachioradialis)** hard at the top to push your bicep peak higher and thicken your arms.
