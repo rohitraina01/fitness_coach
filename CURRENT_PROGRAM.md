@@ -63,3 +63,5 @@ The coach dynamically selects and orders 5–6 movements per session from this v
 - **Half-Kneeling Hip Flexor Stretch**: 2 sets × 45s per side (squeeze rear glute, posterior pelvic tilt).
 - **Scapular Wall Slides**: 15 slow reps against wall (wrists & elbows flat).
 - **Suboccipital Release & Wall Chin Tucks**: 60s skull-base release + 15 × 3s chin retractions.
+
+- **Remote Mobile Posture Cue (2026-11-29 17:19:19)**: maintain neutral pelvis while standing
