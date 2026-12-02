@@ -1,7 +1,7 @@
 # CURRENT SYSTEM STATUS & OPERATIONAL SNAPSHOT
 
-*Last Refreshed: 2026-11-28 (Evening)*  
-*Active System Version: 2.0 (Nov 28 Dynamic Push Ingested & Dynamic Pull Engineered)*  
+*Last Refreshed: 2026-12-03 (Morning)*  
+*Active System Version: 2.1 (Dec 2 Dynamic Pull Ingested & Rule 9 Legs & Core Hard-Locked)*  
 *Authoritative Record: Local Markdown, CSV databases, and Excel analytics dashboard*
 
 ---
@@ -25,7 +25,15 @@
 ---
 
 ## 3. TRAINING PERFORMANCE & OVERLOAD TRAJECTORY
-All 18 historical workouts (340 total sets) are now fully imported and verified:
+All 19 historical workouts (358 total sets) are now fully imported and verified:
+- **Dynamic Pull Session (Dec 2 - W-20261202-01)**: 18 sets in ~50m real duration (phone shut off at 88m 23s):
+  - **Dumbbell Hammer Curl**: **7.5 kg × 12, 12, 10 (34 total reps @ 7.5 kg)** — **ALL-TIME VOLUME DENSITY PR** (up from 7.5×7, 5×7, 5×6 on Nov 21).
+  - **Pull-Up**: **0.0 kg (BW) × 5 reps** (Matched Nov 7 all-time PR).
+  - **Lat Pulldown**: **45.0 kg × 9, 8, 7 (24 reps)**.
+  - **One-Arm Dumbbell Row**: **12.5 kg × 12, 12, 8 (32 reps)** (Improved Set 2 from 10 → 12 vs. Nov 21).
+  - **EZ-Bar Bicep Curl**: **20.0 kg × 10, 9, 8 (27 reps)** (Matched Nov 21 total reps).
+  - **Machine Rear Delt Fly**: **17.5 kg × 10, 8, 15.0 kg × 8** (Done #5 after DB Rows instead of #2 fresh).
+  - **Seated Cable Row (V-Bar)**: **60.0 kg × 8, 6** (Crashed after executing both curls beforehand).
 - **Dynamic Push PRs (Nov 28 - W-20261128-01)**: 21 sets in 76m 01s!
   - **Smith Machine Bench Press**: **47.5 kg × 10 reps [ALL-TIME PR, +4 reps!]**, **42.5 kg × 10 reps [PR]**, 42.5 kg × 5.
   - **Overhead Cable Triceps Extension**: **20.0 kg × 12 reps [ALL-TIME REP PR!]**, 20.0 kg × 5, 20.0 kg × 4 → Dropsets 15.0 kg × 3 → 10.0 kg × 3.
@@ -71,16 +79,17 @@ All 18 historical workouts (340 total sets) are now fully imported and verified:
 ---
 
 ## 4. IMMEDIATE NEXT SESSION
-- **Scheduled Session**: **DYNAMIC PULL SESSION (7-DAY RECOVERY • LAT WIDTH, FRESH REAR DELTS & ARM THICKNESS)**
+- **Scheduled Session**: **LEGS & ANTI-APT CORE (CYCLE 4 • RULE 9 HARD-LOCKED)**
 - **Target Date**: Immediate / Next Gym Day
-- **Autoregulation Rationale**: Synthesized from `coach_brief_context.py`: Chest, delts, and triceps are fatigued from Nov 28 (`2/10`). Pulling musculature (Lats, Upper Back, Rear Delts, Biceps) has rested **7 full days since Nov 21** (`10/10` Freshness). Rule 9 shows 1 consecutive upper session (`Push Nov 28`); after this Pull session, Legs & Core becomes mandatory.
-- **Focus Movements & Explicit Targets (17 Working Sets, Rule 10 Interleaved)**:
-  1. **Close-Grip / Neutral Lat Pulldown**: 3 sets × 7–10 reps @ **50.0 kg top-set / 45.0 kg back-off** *(Warm-up: 30 kg × 10 + 15 kg Straight-Arm Pulldown × 12)*.
-  2. **Reverse Pec Deck (Rear Delt Fly)**: 3 sets × 12–15 reps @ **17.5 kg pin** *(Placed #2 fresh before heavy rows to prevent rear/side delt burn)*.
-  3. **Seated Cable Row (V-Bar, Elbows 30°–45°)**: 3 sets × 10–12 reps @ **65.0 kg pin** *(Chase 12, 12, 12 to clear 65 kg ceiling over Nov 21's 12, 12, 10)*.
-  4. **EZ-Bar Bicep Curl**: 3 sets × 8–12 reps @ **20.0 kg bar** *(Gives lats/mid-back recovery before DB rows)*.
-  5. **Bench-Braced One-Arm DB Row**: 3 sets × 10–12 reps @ **12.5 kg per hand** *(Chase 12, 12, 11+ over Nov 21's 12, 10, 10)*.
-  6. **Dumbbell Hammer Curl**: 2 sets × 8–12 reps @ **7.5 kg / 5.0 kg per hand** *(Refreshed after DB rows—no back-to-back curl crash)*.
+- **Autoregulation Rationale**: Synthesized from `coach_brief_context.py`: **Rule 9 Hard-Lock active** (2 consecutive upper sessions completed: Push Nov 28 + Pull Dec 2). Pulling musculature is fatigued (`2/10`, 1d ago); Legs & Core has rested **6 full days since Nov 27** (`10/10` Freshness). Interleaved under Rule 10 so quads never stack back-to-back.
+- **Focus Movements & Explicit Targets (17 Working Sets + 4 Stretch Holds, Rule 10 Interleaved)**:
+  1. **Leg Press (Narrow / Mid-Low Stance, 0% Glute)**: 3 sets × 8–12 reps @ **60.0 kg top-set / 54.0 kg back-off** *(Warm-up: 27–30 kg × 10; stop cleanly at 90° knee bend)*.
+  2. **Lying Leg Curl (Toes Strictly Dorsiflexed)**: 3 sets × 10–12 reps @ **5.0 kg pin** *(Placed #2 to give quads recovery between pressing and extensions; chase 12, 12, 10+)*.
+  3. **Leg Extension Machine**: 3 sets × 10–15 reps @ **12.0 kg pin** *(Chase 12, 12, 12 with 1s top lockout + 3s negative)*.
+  4. **Elevated Single-Leg Bodyweight Calf Raise (`BW_CALF_RAISE`)**: 3 sets × 12–18 reps/leg @ **0.0 kg BW** *(2s dead stop at bottom stretch; no Standing Calf Machine exists)*.
+  5. **Bodyweight Floor Crunch**: 3 sets × 12–15 reps @ **0.0 kg BW** *(Lower back 100% glued to floor; chase 15, 13, 10+)*.
+  6. **Deadbug Anti-APT Core**: 2 sets × 8–10 slow reps/side @ **0.0 kg BW** *(3s slow extension; zero lumbar arch)*.
+  7. **Half-Kneeling Hip Flexor Stretch**: **4 total holds (2 per leg) × 35–45 sec**.
 - **Blueprint Location**: [CURRENT_NEXT_WORKOUT.md](file:///d:/Workspace/fitness_coach/CURRENT_NEXT_WORKOUT.md) & [next_workout.html](file:///d:/Workspace/fitness_coach/OUTPUTS/mobile/next_workout.html)
 
 ---
@@ -90,4 +99,5 @@ All 18 historical workouts (340 total sets) are now fully imported and verified:
 - **Resolved**: Leg Extension 12.0 kg volume PR (12, 10, 7 = 29 reps) & Deadbug 28-rep PR recorded.
 - **Resolved**: Equipment catalog updated (`BW_CALF_RAISE` added; Standing Calf Raise Machine removed from active prescriptions).
 - **Resolved**: Mobile app exporter & JS patched so stretch/hold targets and per-exercise Mind-Muscle Connection cues update accurately.
-- **Critical Action Required**: Elevate daily protein floor from 108g average to 145g minimum and maintain 2–3x/week session cadence.
+- **Resolved**: Dec 2 Dynamic Pull (`W-20261202-01`) ingested, Hammer Curl 34-rep density PR logged, and Rule 9 Hard-Lock triggered for Legs & Core.
+- **Critical Action Required (Biometrics & Nutrition Blind Spot)**: Morning weight (last logged Oct 11, 53d ago) and nutrition/protein logs (last logged Oct 10, 54d ago) are critically stale. Submit a raw check-in via mobile before next `/log` to restore calorie/protein calibration against the 145g/day floor.

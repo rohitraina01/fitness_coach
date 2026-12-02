@@ -1,3 +1,17 @@
+### [2026-12-03 - Update 2.1] - Dec 2 Dynamic Pull Ingestion, Row Diagnosis & Rule 9 Legs & Core Synthesis
+- **Dynamic Pull Ingestion (`W-20261202-01`)**:
+  - Ingested 18 sets in ~50m real duration (88m 23s timer due to phone shutdown) from mobile buffer (`WORKOUT_LOGS/incoming_raw_log.txt`).
+  - Smashed **Hammer Curl Volume Density PR**: **7.5 kg × 12, 12, 10 (34 reps @ 7.5 kg)** vs. Nov 21's `7.5×7, 5×7, 5×6`.
+  - Matched **Pull-Up PR** (`5 reps`), recorded **Lat Pulldown** (`45.0 kg × 9, 8, 7`), **One-Arm DB Row** (`12.5 kg × 12, 12, 8`), **EZ-Bar Curl** (`20.0 kg × 10, 9, 8`), **Reverse Pec Deck** (`17.5 kg × 10, 8, 15.0 kg × 8`), and **Seated Cable Row** (`60.0 kg × 8, 6`).
+  - Diagnosed Seated Row crash: trainee placed both `EZ-Bar Curl` (#3) and `Hammer Curl` (#6) *before* `Seated Cable Row` (#7), exhausting elbow flexors before the final row.
+  - Addressed trainee's "swing to hip" DB Row feedback with vertical elbow-path cue and documented high-stability replacements (`CHEST_SUPPORTED_ROW` / `SINGLE_ARM_CABLE_ROW`) for next Pull cycle.
+  - Fixed stray typo on line 1 of `CURRENT_PROGRAM.md`.
+- **Rule 9 Hard-Lock → Legs & Core (Cycle 4) Engineered (`CURRENT_NEXT_WORKOUT.md`)**:
+  - Synthesized from `scripts/coach_brief_context.py` (2 consecutive upper sessions Push Nov 28 + Pull Dec 2; Legs rested 6d): **Leg Press (60kg test / 54kg back-off) → Lying Leg Curl (5kg) → Leg Extension (12kg) → Elevated Single-Leg BW Calf Raise → Floor Crunch → Deadbug (3s slow tempo) → Hip Flexor Stretch (4 holds × 35–45s)** (17 working sets, Rule 10 interleaved).
+  - Refreshed `DASHBOARD/fitness_dashboard.xlsx`, mobile exports (`OUTPUTS/mobile/`, `docs/`, `bridge/web/`), and passed `audit_integrity.py` & `audit_program.py`.
+
+---
+
 ### [2026-11-28 - Update 2.0] - Dynamic Push Ingestion (PRs), Triceps Feedback & Dynamic Pull Synthesis
 - **Mobile Raw Nutrition/Weight Buffer & 3-Tier Memory Architecture (`CONCISE_COACH_BRIEF.md`)**:
   - Added `NUTRITION_LOGS/incoming_raw_checkin.txt` and a dedicated **Nutrition, Weight & Life Check-In** raw layer box in the mobile app (`docs/index.html`, `docs/app.js`, `bridge/web/`) that appends raw calorie/protein/weight app exports or life notes directly to GitHub for `/log` normalization.
