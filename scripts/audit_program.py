@@ -48,6 +48,10 @@ def classify_exercise(name):
         return "LAT_PULLDOWN", "LATS_BACK"
     if "one-arm" in n and "row" in n and "db" in n:
         return "DB_SINGLE_ARM_ROW", "LATS_BACK"
+    if "chest-supported" in n or "chest supported" in n:
+        return "CHEST_SUPPORTED_ROW", "LATS_BACK"
+    if "single-arm cable row" in n or "single arm cable row" in n:
+        return "SINGLE_ARM_CABLE_ROW", "LATS_BACK"
     if "seated cable row" in n or "cable row" in n:
         return "SEATED_CABLE_ROW", "LATS_BACK"
     if "rear delt" in n or "reverse pec deck" in n:
@@ -56,6 +60,8 @@ def classify_exercise(name):
         return "EZ_BAR_CURL", "BICEPS"
     if "hammer curl" in n:
         return "HAMMER_CURL", "BICEPS"
+    if "cable curl" in n:
+        return "CABLE_CURL", "BICEPS"
     if "leg press" in n:
         return "LEG_PRESS", "QUADS"
     if "leg extension" in n:
@@ -183,7 +189,7 @@ def audit_program():
                 errors.append("CURRENT_NEXT_WORKOUT [PUSH]: Missing dual-profile Lateral Raises (Cable + DB).")
         if "PULL" in title and "REAR_DELT_FLY" in eids_seen:
             rd_idx = eids_seen.index("REAR_DELT_FLY")
-            for row_eid in ("SEATED_CABLE_ROW", "DB_SINGLE_ARM_ROW"):
+            for row_eid in ("SEATED_CABLE_ROW", "DB_SINGLE_ARM_ROW", "CHEST_SUPPORTED_ROW", "SINGLE_ARM_CABLE_ROW"):
                 if row_eid in eids_seen and rd_idx > eids_seen.index(row_eid):
                     errors.append(f"CURRENT_NEXT_WORKOUT [PULL]: REAR_DELT_FLY should precede {row_eid}.")
 

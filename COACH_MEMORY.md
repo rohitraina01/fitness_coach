@@ -1,6 +1,6 @@
 # COACH MEMORY: CONTINUOUS TRAINEE CONTEXT & PROGRESSION ENGINE
 
-*Last Refreshed: 2026-12-05 19:45:00*  
+*Last Refreshed: 2026-12-05 23:05:00*  
 *Purpose: Authoritative living ledger of trainee biomechanics, soreness states, behavioral patterns, active queue autoregulation, and progressive overload bottlenecks. Read on every coaching turn to guarantee zero amnesia and hyper-optimized aesthetic acceleration.*
 
 ---
@@ -27,8 +27,9 @@ Workouts are governed by **muscular recovery and joint freshness**, never rigid 
 | 13 | **Dynamic Push (Cycle 3)** | Upper Chest, Dual Laterals, Long-Head Triceps | **COMPLETED** | **2026-11-28 (`W-20261128-01`)** |
 | 14 | **Dynamic Pull (Cycle 3)** | Lat Width, Rear Delts, Row Density, Arms | **COMPLETED** | **2026-12-02 (`W-20261202-01`)** |
 | 15 | **Legs & Core (Cycle 4)** | Quads, Hamstrings, BW Calves, Anti-APT Core | **COMPLETED** | **2026-12-04 (`W-20261204-01`)** |
-| 16 | **Dynamic Push (Cycle 4)** | Upper Chest, Dual Laterals, Long-Head Triceps | **NEXT GYM** | **UNLOCKED (Push Rested 7d; Rule 9 Reset)** |
-| 17 | **Dynamic Pull (Cycle 4)** | Lat Width, Rear Delts (Fresh), Chest/Cable Row, Arms | **QUEUED** | **Unlocks After Dynamic Push** |
+| 16 | **Dynamic Push (Cycle 4)** | Upper Chest, Dual Laterals, Long-Head Triceps | **COMPLETED** | **2026-12-05 (`W-20261205-01`)** |
+| 17 | **Dynamic Pull (Cycle 4)** | Lat Width, Rear Delts (Fresh), Chest-Supported Row, Arms | **NEXT GYM** | **UNLOCKED (Pull Rested 3d+; Rule 9 = 1/2 Upper)** |
+| 18 | **Legs & Core (Cycle 5)** | Quads (60kg Test), Leg Curl Interleave, Single-Leg Calves, Core | **QUEUED** | **HARD-LOCKS After Dynamic Pull (Rule 9)** |
 
 ### Active Autoregulation History & Tactical Swaps
 - **2026-10-13 Leg Baseline**: Established clean 45kg Leg Press, 10kg Leg Ext, 80kg Calf Raise with 0% glute recruitment.
@@ -44,6 +45,7 @@ Workouts are governed by **muscular recovery and joint freshness**, never rigid 
 - **2026-11-28 Dynamic Push Executed (76m - W-20261128-01)**: Smashed **Smith Machine Bench Press All-Time PR (47.5 kg × 10 reps [+4 reps!] & 42.5 kg × 10)** after interleaved Cable Lateral Raises (39 reps density PR)! Conquered **Overhead Cable Triceps Ext 20.0 kg × 12 reps [ALL-TIME REP PR]**, then dropped sharply (`5, 4 -> 15x3 -> 10x3`) due to going to 0 RIR + adding unprescribed extra sets/dropsets that pushed duration to 76m. Reinforced coaching stance: 1 direct triceps exercise (`Overhead Cable Ext`, 3 sets) is optimal on 2-compound-press Push days (compounds already hit lateral/medial heads); 2 triceps exercises only belong on 1-compound-press Push days. Queue advances to **Dynamic Pull (Cycle 3)** (7d rested).
 - **2026-12-02 Dynamic Pull Executed (~50m real / 88m timer - W-20261202-01)**: Executed 18 working sets across 7 exercises (`Pull-Up` 5 reps, `Lat Pulldown` 45×9,8,7, `EZ-Bar Curl` 20×10,9,8, `DB Row` 12.5×12,12,8, `Rear Delt Fly` 17.5×10,8 / 15×8, `Hammer Curl` 7.5×12,12,10 [34 reps Density PR!], `Seated Row` 60×8,6). Trainee reordered curls (`EZ` #3 + `Hammer` #6) *before* `Seated Cable Row` (#7), exhausting elbow flexors before the final row and causing the `60×8,6` crash. Reported "swing to hip" feel on DB Rows; diagnosed vertical elbow-path cue vs. switching to `CHEST_SUPPORTED_ROW` / `SINGLE_ARM_CABLE_ROW`. **Rule 9 HARD-LOCK triggered** → Next session locked to **Legs & Core (Cycle 4)**.
 - **2026-12-04 Legs & Core Executed (50m 11s - W-20261204-01)**: Satisfied Rule 9 cleanly within duration cap (18 working sets, 2,422 kg): matched Nov 27 across **Leg Press (`54.0×12,12,12`)**, **Leg Extension (`12.0×12,10,7`)**, **Lying Leg Curl (`5.0×10,9,7`)**, **BW Calf Raise (`20,20,14`)**, **Floor Crunch (`15,12,8`)**, and **Deadbug (`8,8,12`)**. Flagged zero overload progression, keeping Leg Extension #2 before Leg Curl (ignoring Rule 10 interleave), skipping the `60.0 kg` Leg Press test & single-leg calf upgrade, and skipping **Hip Flexor Stretch** (app bug auto-copied Nov 27's `37s,33s,40s,31s` holds—excluded from logs). **Rule 9 Reset → Queue unlocks to Dynamic Push (Cycle 4)** (7d rested).
+- **2026-12-05 Dynamic Push Executed (77m 28s - W-20261205-01)**: Trainee reported *"Weak day today"*, yet smashed **Cable Lateral Raise Volume Density PR (`2.5 kg × 15, 16, 16 = 47 reps`)** and matched **Pec Deck PR (`35.0 kg × 12`)**. Pressing compounds stalled/regressed (`Incline DB 12.5×10(W), 22.5×6, 22.5×6, 20×9`; `Smith Bench 47.5×7, 47.5×3, 42.5×7`; `Overhead Triceps 20×9, 15×12, 15×8`) due to skipping prescribed Set 2 back-offs (`22.5 kg` & `47.5 kg` stayed heavy), adding unprescribed DB Lateral dropsets + 3rd Pec Deck junk set (`77m` overrun), back-to-back training after Dec 4 Legs, and 55–56d unmonitored nutrition/weight. **Queue advances to Dynamic Pull (Cycle 4)** after 1 full rest day; replacing awkward `DB_SINGLE_ARM_ROW` with **`CHEST_SUPPORTED_ROW`** (65d layoff feeler first) and moving curls strictly after primary rows.
 
 ---
 
@@ -51,15 +53,15 @@ Workouts are governed by **muscular recovery and joint freshness**, never rigid 
 
 | Muscle Group | Soreness / Recovery Status | Freshness (1–10) | Tactical Directive for Next Session |
 | :--- | :---: | :---: | :--- |
-| **Chest & Upper Chest** | **100% Rested & Primed (Trained Nov 28, 7d ago)** | **10/10** | **NEXT SESSION ANCHOR.** Beat `22.5×6` stagnation on Incline DB; audit `47.5×10` Smith Bench ROM. |
-| **Lateral Delts** | **100% Rested & Primed (Trained Nov 28, 7d ago)** | **10/10** | Dual-profile priority: Lengthened Cable (`#2`) + Shortened DB (`#4`) interleaved cleanly. |
-| **Triceps** | **100% Rested & Primed (Trained Nov 28, 7d ago)** | **10/10** | `OVERHEAD_TRICEPS_EXT` (`#6` fresh after isolations) @ 1 RIR Set 1 to fix Nov 28's `-58%` crash. |
-| **Lats & Upper Back** | **Recovered (Trained Dec 2, 3d ago)** | **9/10** | Ready for Dynamic Pull (Cycle 4) right after Push. |
-| **Biceps & Brachialis** | **Recovered (Trained Dec 2, 3d ago)** | **9/10** | Recovered from Hammer Curl 34-rep density PR; keep curls *after* rows next Pull. |
-| **Rear Delts** | **Recovered (Trained Dec 2, 3d ago)** | **9/10** | Place Reverse Pec Deck #2 fresh on next Pull. |
-| **Quads & Hamstrings** | **Fatigued (Trained Dec 4, 1d ago)** | **3/10** | Entering 48–72h recovery; enforce Rule 10 Leg Curl interleave & 60kg Leg Press next leg day. |
-| **Calves** | **Fatigued (Trained Dec 4, 1d ago)** | **4/10** | Entering recovery; upgrade to Elevated Single-Leg BW Calf Raises next cycle. |
-| **Core / Pelvis** | **Fatigued (Trained Dec 4, 1d ago)** | **4/10** | **Hip Flexor Stretch skipped Dec 4** — execute 2×45s/side daily desk resets immediately. |
+| **Chest & Upper Chest** | **Fatigued (Trained Dec 5, 0d ago)** | **1/10** | Needs 48–72h recovery; drop Set 2 weight next Push (`20kg` Incline, `42.5kg` Smith). |
+| **Lateral Delts** | **Fatigued (Trained Dec 5, 0d ago)** | **1/10** | 47-rep Cable PR + 5-set DB Lateral dropsets; ready for `5.0 kg` Cable test next Push. |
+| **Triceps** | **Fatigued (Trained Dec 5, 0d ago)** | **2/10** | Entering 48h recovery after `20×9, 15×12, 8`. |
+| **Lats & Upper Back** | **Rested & Primed (Trained Dec 2, 3d ago)** | **9/10** | **NEXT SESSION ANCHOR (after 1 rest day).** Swap DB Row to `CHEST_SUPPORTED_ROW` (`20kg` + feeler); place `Seated Row` #3 before curls. |
+| **Biceps & Brachialis** | **Rested & Primed (Trained Dec 2, 3d ago)** | **9/10** | `EZ-Bar Curl` (`20kg`) #4 (2 sets) + `Hammer Curl` (`7.5kg`) #6 (3 sets) strictly after rows. |
+| **Rear Delts** | **Rested & Primed (Trained Dec 2, 3d ago)** | **9/10** | Place `REAR_DELT_FLY` #2 fresh (`17.5 kg`) to clear stagnation flag (`10` vs `12` best). |
+| **Quads & Hamstrings** | **Recovering (Trained Dec 4, 1d ago)** | **5/10** | Recovering; hard-locks under Rule 9 right after Dynamic Pull. |
+| **Calves** | **Recovering (Trained Dec 4, 1d ago)** | **5/10** | Upgrade to Elevated Single-Leg BW Calf Raise next Leg cycle. |
+| **Core / Pelvis** | **Recovering (Trained Dec 4, 1d ago)** | **5/10** | Complete 2 × 45s/side Hip Flexor Stretch desk resets daily (skipped Dec 4). |
 
 ---
 
@@ -135,4 +137,5 @@ Workouts are governed by **muscular recovery and joint freshness**, never rigid 
 | **2026-11-28** | Dynamic Push Ingested (76m) & Anti-Sycophancy Calibration | Ingested `W-20261128-01`: Smith Bench **47.5 kg × 10 PR** (+4 reps), Overhead Triceps **20.0 kg × 12 PR**, Cable Lateral 39 reps PR. Flagged 76m overrun from +5 unprescribed extra sets/dropsets. Trainee called out sycophantic flipping on exercise counts; established strict Coach Backbone rule in `MASTER_COACH_PROMPT.md` and defended why 1 direct triceps exercise (Overhead Ext) is optimal on 2-compound-press Push days. Dynamically prescribed **Dynamic Pull (Cycle 3)** next (7d rest). | Logged (`W-20261128-01`) |
 | **2026-12-03** | Dec 2 Dynamic Pull Ingested (~50m) & Rule 9 Hard-Lock | Ingested `W-20261202-01`: Hammer Curl **7.5 kg × 12, 12, 10 (34 reps Density PR)**, Pull-Up 5 reps, Lat Pulldown 45×9,8,7, DB Row 12.5×12,12,8, Rear Delt Fly 17.5×10,8 / 15×8, Seated Row 60×8,6. Diagnosed Seated Row crash: trainee placed *both* curls (`EZ` #3 + `Hammer` #6) before `Seated Row` (#7), exhausting elbow flexors. Addressed DB Row "swing to hip" feedback with vertical elbow-path cue & high-stability `CHEST_SUPPORTED_ROW` / `SINGLE_ARM_CABLE_ROW` alternatives for next Pull. Flagged 53–54d stale weight/nutrition data. Enforced **Rule 9 Hard-Lock → Legs & Core (Cycle 4)** with Rule 10 Quad-Hamstring interleaving. | Logged (`W-20261202-01`) |
 | **2026-12-05** | Dec 4 Legs & Core Ingested (50m) & Parser Fix | Caught and stripped app-bug auto-copied Hip Flexor Stretch (`37s,33s,40s,31s` from Nov 27; trainee confirmed skipped). Fixed `scripts/ingest_workout.py` regex so `Set N (superset):` core lines parse cleanly. Ingested `W-20261204-01` (18 sets, 2,422 kg): matched Nov 27 across all 6 movements. Flagged zero progression, unexecuted Leg Curl interleave / 60kg Leg Press test, and 55–56d stale biometrics. Reset **Rule 9** → dynamically prescribed **Dynamic Push (Cycle 4)** (Push rested 7d). | Logged (`W-20261204-01`) |
+| **2026-12-05** | Dec 5 Dynamic Push Ingested (77m) & Warm-Up Parser Fix | Ingested `W-20261205-01` (`21` sets: `1` warm-up + `20` working/dropset, `2,852.5 kg`). Fixed `ingest_workout.py` to classify `12.5 kg` Incline DB warm-ups as `W` (`RIR=4`) and fix `DYNAMIC` session naming. Celebrated **Cable Lateral Raise Density PR (`2.5 kg × 15, 16, 16 = 47 reps`)** & **Pec Deck `35 kg × 12` match**, while diagnosing `"Weak day today"` (`22.5×6` Incline stall, `47.5×7→3` Smith crash, unprescribed dropsets/77m overrun, unlogged nutrition/weight). Dynamically prescribed **Dynamic Pull (Cycle 4)** replacing awkward DB Row with `CHEST_SUPPORTED_ROW` (after 1 full rest day). | Logged (`W-20261205-01`) |
 

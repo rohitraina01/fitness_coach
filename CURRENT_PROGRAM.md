@@ -49,7 +49,7 @@ The coach dynamically selects and orders 5–6 movements per session from this v
 | **Lateral Delts** | `CABLE_LATERAL_RAISE` (lengthened), `DB_LATERAL_RAISE` (shortened) | **NO 6.0 kg DB** (5 → 7 kg is +40%; build reps to 15–20 @ 5 kg or use 2.5 kg cables) |
 | **Triceps** | `OVERHEAD_TRICEPS_EXT` (long-head stretch priority), `TRICEPS_PUSHDOWN`, `ROPE_PUSHDOWN` | +5 kg jumps on stacks (master 12–15 reps before jumping pin) |
 | **Vertical Pull (Lats)** | `PULL_UP`, `LAT_PULLDOWN` (Neutral/Close), `SINGLE_ARM_LAT_PULLDOWN`, `STRAIGHT_ARM_PULLDOWN` | Lifting wrist straps mandatory |
-| **Horizontal Pull (Back)** | `SEATED_CABLE_ROW` (V-Bar, elbows 30–45°), `DB_SINGLE_ARM_ROW` (bench-braced) | **NO unstable standing/unsupported cable rows** |
+| **Horizontal Pull (Back)** | `SEATED_CABLE_ROW` (V-Bar, elbows 30–45°), `CHEST_SUPPORTED_ROW`, `SINGLE_ARM_CABLE_ROW`, `DB_SINGLE_ARM_ROW` (bench-braced) | **NO unstable standing/unsupported cable rows** |
 | **Rear Delts** | `REAR_DELT_FLY` (Reverse Pec Deck), `FACE_PULL` | Train *before* heavy rows to avoid rear/side delt burn |
 | **Biceps / Brachialis** | `EZ_BAR_CURL`, `HAMMER_CURL`, `CABLE_CURL`, `INCLINE_DB_CURL` | 5.0 / 7.5 kg DBs for Hammer Curls |
 | **Quads (0% Glute)** | `LEG_PRESS` (narrow/mid-low stance), `LEG_EXTENSION` | **ZERO Squats, Deadlifts, Hip Thrusts, Lunges** |

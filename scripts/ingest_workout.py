@@ -159,6 +159,8 @@ def parse_notes_to_sets(raw_notes, catalog):
             set_type = "W"
         elif target_eid == "LEG_EXTENSION" and load < 6.0 and any("10" in l for l in lines):
             set_type = "W"
+        elif target_eid == "INCLINE_DB_PRESS" and load <= 15.0 and any("20" in l or "22.5" in l for l in lines):
+            set_type = "W"
         elif is_dropset_line:
             # If the immediate preceding set was the same exercise, check load
             if sets_data and sets_data[-1]["exercise"] == target_eid:
@@ -181,7 +183,7 @@ def parse_notes_to_sets(raw_notes, catalog):
                 "reps": r,
                 "units": "kg",
                 "set_type": set_type,
-                "rir": 0 if is_dropset_line or is_pr_flag else 2,
+                "rir": 4 if set_type == "W" else (0 if is_dropset_line or is_pr_flag else 2),
                 "is_pr": is_pr_flag,
                 "notes": line
             }
@@ -434,7 +436,7 @@ def ingest_from_buffer(extra_notes=""):
         with open(next_workout_path, "r", encoding="utf-8") as f:
             nw_text = f.read().upper()
 
-    if "dynamic" in nw_text and session_type.lower() in nw_text.lower():
+    if "DYNAMIC" in nw_text and session_type.upper() in nw_text:
         session_name = f"Dynamic {session_type} Session"
     elif "pull" in session_type.lower():
         if "b" in declared_name.lower() or "PULL B" in nw_text:

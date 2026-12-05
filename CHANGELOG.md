@@ -1,3 +1,16 @@
+### [2026-12-05 - Update 2.3] - Dec 5 Dynamic Push Ingestion, Warm-Up Fix & Dynamic Pull (Cycle 4) Synthesis
+- **Dynamic Push Ingestion (`W-20261205-01`) & Parser Calibration**:
+  - Fixed `scripts/ingest_workout.py` to classify `12.5 kg` Incline DB warm-ups as `set_type='W'` (`RIR=4`) and fix case-sensitivity on `DYNAMIC` session naming.
+  - Ingested `21` sets (`1` warm-up + `20` working/drop sets, `77m 28s`, `2,852.5 kg`) from `WORKOUT_LOGS/incoming_raw_log.txt` and cleared buffer.
+  - Smashed **Cable Lateral Raise Volume Density PR (`2.5 kg × 15, 16, 16 = 47 reps`)** and matched **Pec Deck PR (`35.0 kg × 12`)**.
+  - Diagnosed `"Weak day today"` (`Incline DB 22.5×6` stall, `Smith Bench 47.5×7→3` crash, `Pec Deck 30×6→4` crash, `Overhead Triceps 20×9`) from skipping prescribed Set 2 back-off loads, adding unprescribed DB Lateral dropsets + 3rd Pec Deck set (`77m` overrun), consecutive-day fatigue after Dec 4 Legs, and 55–56d stale nutrition/weight logs.
+- **Dynamic Pull (Cycle 4) Synthesized (`CURRENT_NEXT_WORKOUT.md`)**:
+  - Built dynamically from `scripts/coach_brief_context.py` (`Rule 9 = 1/2 Upper`, Pull rested 3d+): **Lat Pulldown (`50/45 kg`) → Reverse Pec Deck (`17.5 kg`, fresh #2) → Seated Cable Row (`65/60 kg`, #3 before curls) → EZ-Bar Curl (`20 kg`, 2 sets) → Chest-Supported Row Machine (`20 kg` + `15 kg × 6` 65d feeler, replacing awkward DB Row) → Hammer Curl (`7.5 kg`, 3 sets)** (17 working sets, Rule 10 interleaved).
+  - Updated `CURRENT_PROGRAM.md` & `scripts/audit_program.py` to recognize `CHEST_SUPPORTED_ROW`, `SINGLE_ARM_CABLE_ROW`, and `CABLE_CURL`.
+  - Refreshed `DASHBOARD/fitness_dashboard.xlsx`, mobile exports, and verified `audit_integrity.py`, `audit_program.py`, and test suite.
+
+---
+
 ### [2026-12-05 - Update 2.2] - Dec 4 Legs & Core Ingestion, Parser Fix & Dynamic Push (Cycle 4) Synthesis
 - **Legs & Core Ingestion (`W-20261204-01`) & Data Integrity**:
   - Identified and stripped auto-copied Nov 27 Hip Flexor Stretch lines (`37s, 33s, 40s, 31s`) from the Dec 4 app export after trainee confirmed no stretching was performed.

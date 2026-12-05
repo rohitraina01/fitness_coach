@@ -1,5 +1,40 @@
 [
   {
+    "workout_id": "W-20261205-01",
+    "date": "2026-12-05",
+    "session_type": "Push (Dynamic Push Session)",
+    "duration": "77 min",
+    "exercises": [
+      {
+        "name": "Incline Dumbbell Press",
+        "summary": "Incline Dumbbell Press: 12.5kg x 10, 22.5kg x 6, 22.5kg x 6, 20.0kg x 9"
+      },
+      {
+        "name": "Cable Lateral Raise",
+        "summary": "Cable Lateral Raise: 2.5kg x 15, 2.5kg x 16, 2.5kg x 16"
+      },
+      {
+        "name": "Smith Machine Bench Press",
+        "summary": "Smith Machine Bench Press: 47.5kg x 7, 47.5kg x 3, 42.5kg x 7"
+      },
+      {
+        "name": "Dumbbell Lateral Raise",
+        "summary": "Dumbbell Lateral Raise: 5.0kg x 15, 5.0kg x 8, 2.5kg x 8, 5.0kg x 7, 2.5kg x 7"
+      },
+      {
+        "name": "Pec Deck Machine Fly",
+        "summary": "Pec Deck Machine Fly: 35.0kg x 12, 30.0kg x 6, 30.0kg x 4"
+      },
+      {
+        "name": "Overhead Cable Triceps Extension",
+        "summary": "Overhead Cable Triceps Extension: 20.0kg x 9, 15.0kg x 12, 15.0kg x 8"
+      }
+    ],
+    "raw_text": "=== WORKOUT REPORT ===\nName:      Workout\nDate:      Saturday, Dec 5 2026 \u2013 4:01 PM\nDuration:  77m 28s\nVolume:    2852.5 kg\nSets:      21\nExercises: 6",
+    "template_text": "Incline Dumbbell Press: 12.5kg x 10, 22.5kg x 6, 22.5kg x 6, 20.0kg x 9\nCable Lateral Raise: 2.5kg x 15, 2.5kg x 16, 2.5kg x 16\nSmith Machine Bench Press: 47.5kg x 7, 47.5kg x 3, 42.5kg x 7\nDumbbell Lateral Raise: 5.0kg x 15, 5.0kg x 8, 2.5kg x 8, 5.0kg x 7, 2.5kg x 7\nPec Deck Machine Fly: 35.0kg x 12, 30.0kg x 6, 30.0kg x 4\nOverhead Cable Triceps Extension: 20.0kg x 9, 15.0kg x 12, 15.0kg x 8",
+    "copy_prompt": "/log\n# Session: Push (Dynamic Push Session) (2026-12-05)\nIncline Dumbbell Press: 12.5kg x 10, 22.5kg x 6, 22.5kg x 6, 20.0kg x 9\nCable Lateral Raise: 2.5kg x 15, 2.5kg x 16, 2.5kg x 16\nSmith Machine Bench Press: 47.5kg x 7, 47.5kg x 3, 42.5kg x 7\nDumbbell Lateral Raise: 5.0kg x 15, 5.0kg x 8, 2.5kg x 8, 5.0kg x 7, 2.5kg x 7\nPec Deck Machine Fly: 35.0kg x 12, 30.0kg x 6, 30.0kg x 4\nOverhead Cable Triceps Extension: 20.0kg x 9, 15.0kg x 12, 15.0kg x 8"
+  },
+  {
     "workout_id": "W-20261204-01",
     "date": "2026-12-04",
     "session_type": "Legs (Cycle 4: Legs & Core)",
@@ -224,40 +259,5 @@
     "raw_text": "=== WORKOUT REPORT ===\nName:      push b\nDate:      Saturday, Nov 14 2026 \u2013 10:41 AM\nDuration:  121m 4s\nVolume:    2980.0 kg\nSets:      19\nExercises: 6",
     "template_text": "Incline Dumbbell Press: 22.5kg x 6, 20.0kg x 10, 20.0kg x 9\nOverhead Cable Triceps Extension: 20.0kg x 10, 20.0kg x 8, 20.0kg x 7\nCable Lateral Raise: 2.5kg x 12, 2.5kg x 12, 2.5kg x 12\nPec Deck Machine Fly: 35.0kg x 12, 35.0kg x 11, 35.0kg x 6\nDumbbell Lateral Raise: 5.0kg x 12, 5.0kg x 12, 5.0kg x 7, 2.5kg x 10\nCable Triceps Pushdown: 20.0kg x 12, 20.0kg x 12, 20.0kg x 10",
     "copy_prompt": "/log\n# Session: Push (Day 5: Push B) (2026-11-14)\nIncline Dumbbell Press: 22.5kg x 6, 20.0kg x 10, 20.0kg x 9\nOverhead Cable Triceps Extension: 20.0kg x 10, 20.0kg x 8, 20.0kg x 7\nCable Lateral Raise: 2.5kg x 12, 2.5kg x 12, 2.5kg x 12\nPec Deck Machine Fly: 35.0kg x 12, 35.0kg x 11, 35.0kg x 6\nDumbbell Lateral Raise: 5.0kg x 12, 5.0kg x 12, 5.0kg x 7, 2.5kg x 10\nCable Triceps Pushdown: 20.0kg x 12, 20.0kg x 12, 20.0kg x 10"
-  },
-  {
-    "workout_id": "W-20261107-01",
-    "date": "2026-11-07",
-    "session_type": "Pull (Day 2: Pull A)",
-    "duration": "63 min",
-    "exercises": [
-      {
-        "name": "Pull-Up",
-        "summary": "Pull-Up: 0.0kg x 5"
-      },
-      {
-        "name": "Lat Pulldown",
-        "summary": "Lat Pulldown: 50.0kg x 6, 50.0kg x 6, 50.0kg x 7"
-      },
-      {
-        "name": "Seated Cable Row",
-        "summary": "Seated Cable Row: 65.0kg x 10, 60.0kg x 12, 60.0kg x 12"
-      },
-      {
-        "name": "Reverse Pec Deck (Rear Delt Fly)",
-        "summary": "Reverse Pec Deck (Rear Delt Fly): 17.5kg x 12, 17.5kg x 12, 17.5kg x 11"
-      },
-      {
-        "name": "Single-Arm Cable Lat Pulldown",
-        "summary": "Single-Arm Cable Lat Pulldown: 10.0kg x 12, 15.0kg x 6, 12.5kg x 11"
-      },
-      {
-        "name": "EZ-Bar Bicep Curl",
-        "summary": "EZ-Bar Bicep Curl: 20.0kg x 12, 20.0kg x 8, 20.0kg x 7"
-      }
-    ],
-    "raw_text": "=== WORKOUT REPORT ===\nName:      Workout\nDate:      Saturday, Nov 7 2026 \u2013 10:18 AM\nDuration:  63m 14s\nVolume:    4540.0 kg\nSets:      16\nExercises: 6",
-    "template_text": "Pull-Up: 0.0kg x 5\nLat Pulldown: 50.0kg x 6, 50.0kg x 6, 50.0kg x 7\nSeated Cable Row: 65.0kg x 10, 60.0kg x 12, 60.0kg x 12\nReverse Pec Deck (Rear Delt Fly): 17.5kg x 12, 17.5kg x 12, 17.5kg x 11\nSingle-Arm Cable Lat Pulldown: 10.0kg x 12, 15.0kg x 6, 12.5kg x 11\nEZ-Bar Bicep Curl: 20.0kg x 12, 20.0kg x 8, 20.0kg x 7",
-    "copy_prompt": "/log\n# Session: Pull (Day 2: Pull A) (2026-11-07)\nPull-Up: 0.0kg x 5\nLat Pulldown: 50.0kg x 6, 50.0kg x 6, 50.0kg x 7\nSeated Cable Row: 65.0kg x 10, 60.0kg x 12, 60.0kg x 12\nReverse Pec Deck (Rear Delt Fly): 17.5kg x 12, 17.5kg x 12, 17.5kg x 11\nSingle-Arm Cable Lat Pulldown: 10.0kg x 12, 15.0kg x 6, 12.5kg x 11\nEZ-Bar Bicep Curl: 20.0kg x 12, 20.0kg x 8, 20.0kg x 7"
   }
 ]
