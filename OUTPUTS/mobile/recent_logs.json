@@ -1,5 +1,40 @@
 [
   {
+    "workout_id": "W-20261204-01",
+    "date": "2026-12-04",
+    "session_type": "Legs (Cycle 4: Legs & Core)",
+    "duration": "50 min",
+    "exercises": [
+      {
+        "name": "Leg Press",
+        "summary": "Leg Press: 54.0kg x 12, 54.0kg x 12, 54.0kg x 12"
+      },
+      {
+        "name": "Leg Extension Machine",
+        "summary": "Leg Extension Machine: 12.0kg x 12, 12.0kg x 10, 12.0kg x 7"
+      },
+      {
+        "name": "Leg Curl Machine",
+        "summary": "Leg Curl Machine: 5.0kg x 10, 5.0kg x 9, 5.0kg x 7"
+      },
+      {
+        "name": "Bodyweight / Single-Leg Calf Raise",
+        "summary": "Bodyweight / Single-Leg Calf Raise: 0.0kg x 20, 0.0kg x 20, 0.0kg x 14"
+      },
+      {
+        "name": "Bodyweight Floor Crunch",
+        "summary": "Bodyweight Floor Crunch: 0.0kg x 15, 0.0kg x 12, 0.0kg x 8"
+      },
+      {
+        "name": "Deadbug Anti-APT Core",
+        "summary": "Deadbug Anti-APT Core: 0.0kg x 8, 0.0kg x 8, 0.0kg x 12"
+      }
+    ],
+    "raw_text": "Workout\n2026-12-04\nDuration: 50m 11s\n\nLeg Press\nSet 1: 12 reps x 54.0 kg\nSet 2: 12 reps x 54.0 kg\nSet 3: 12 reps x 54.0 kg\n\nLeg Extension\nSet 1: 12 reps x 12.0 kg\nSet 2: 10 reps x 12.0 kg\nSet 3: 7 reps x 12.0 kg\n\nLying Leg Curl\nSet 1: 10 reps x 5.0 kg\nSet 2: 9 reps x 5.0 kg\nSet 3: 7 reps x 5.0 kg\n\nBodyweight Calf Raise\nSet 1: 20 reps\nSet 2: 20 reps\nSet 3: 14 reps\n\nCrunch\nSet 1 (superset): 15 reps\nSet 2 (superset): 12 reps\nSet 3 (superset): 8 reps\n\nDead Bug\nSet 1 (superset): 8 reps\nSet 2 (superset): 8 reps\nSet 3 (superset): 12 reps\n\nTrainee Notes: Hip Flexor Stretch lines in original app export (37s, 33s, 40s, 31s) were auto-copied from Nov 27 by app bug and NOT performed.",
+    "template_text": "Leg Press: 54.0kg x 12, 54.0kg x 12, 54.0kg x 12\nLeg Extension Machine: 12.0kg x 12, 12.0kg x 10, 12.0kg x 7\nLeg Curl Machine: 5.0kg x 10, 5.0kg x 9, 5.0kg x 7\nBodyweight / Single-Leg Calf Raise: 0.0kg x 20, 0.0kg x 20, 0.0kg x 14\nBodyweight Floor Crunch: 0.0kg x 15, 0.0kg x 12, 0.0kg x 8\nDeadbug Anti-APT Core: 0.0kg x 8, 0.0kg x 8, 0.0kg x 12",
+    "copy_prompt": "/log\n# Session: Legs (Cycle 4: Legs & Core) (2026-12-04)\nLeg Press: 54.0kg x 12, 54.0kg x 12, 54.0kg x 12\nLeg Extension Machine: 12.0kg x 12, 12.0kg x 10, 12.0kg x 7\nLeg Curl Machine: 5.0kg x 10, 5.0kg x 9, 5.0kg x 7\nBodyweight / Single-Leg Calf Raise: 0.0kg x 20, 0.0kg x 20, 0.0kg x 14\nBodyweight Floor Crunch: 0.0kg x 15, 0.0kg x 12, 0.0kg x 8\nDeadbug Anti-APT Core: 0.0kg x 8, 0.0kg x 8, 0.0kg x 12"
+  },
+  {
     "workout_id": "W-20261202-01",
     "date": "2026-12-02",
     "session_type": "Pull (Day 7: Pull B)",
@@ -224,40 +259,5 @@
     "raw_text": "=== WORKOUT REPORT ===\nName:      Workout\nDate:      Saturday, Nov 7 2026 \u2013 10:18 AM\nDuration:  63m 14s\nVolume:    4540.0 kg\nSets:      16\nExercises: 6",
     "template_text": "Pull-Up: 0.0kg x 5\nLat Pulldown: 50.0kg x 6, 50.0kg x 6, 50.0kg x 7\nSeated Cable Row: 65.0kg x 10, 60.0kg x 12, 60.0kg x 12\nReverse Pec Deck (Rear Delt Fly): 17.5kg x 12, 17.5kg x 12, 17.5kg x 11\nSingle-Arm Cable Lat Pulldown: 10.0kg x 12, 15.0kg x 6, 12.5kg x 11\nEZ-Bar Bicep Curl: 20.0kg x 12, 20.0kg x 8, 20.0kg x 7",
     "copy_prompt": "/log\n# Session: Pull (Day 2: Pull A) (2026-11-07)\nPull-Up: 0.0kg x 5\nLat Pulldown: 50.0kg x 6, 50.0kg x 6, 50.0kg x 7\nSeated Cable Row: 65.0kg x 10, 60.0kg x 12, 60.0kg x 12\nReverse Pec Deck (Rear Delt Fly): 17.5kg x 12, 17.5kg x 12, 17.5kg x 11\nSingle-Arm Cable Lat Pulldown: 10.0kg x 12, 15.0kg x 6, 12.5kg x 11\nEZ-Bar Bicep Curl: 20.0kg x 12, 20.0kg x 8, 20.0kg x 7"
-  },
-  {
-    "workout_id": "W-20261021-01",
-    "date": "2026-10-21",
-    "session_type": "Legs (Day 3: Legs & Core)",
-    "duration": "61 min",
-    "exercises": [
-      {
-        "name": "Leg Press",
-        "summary": "Leg Press: 54.0kg x 12, 54.0kg x 12, 54.0kg x 12"
-      },
-      {
-        "name": "Standing Calf Raise",
-        "summary": "Standing Calf Raise: 0.0kg x 20, 0.0kg x 20, 0.0kg x 15"
-      },
-      {
-        "name": "Leg Extension Machine",
-        "summary": "Leg Extension Machine: 12.0kg x 5, 7.5kg x 11, 7.5kg x 9"
-      },
-      {
-        "name": "Leg Curl Machine",
-        "summary": "Leg Curl Machine: 5.0kg x 12, 5.0kg x 9, 2.5kg x 5"
-      },
-      {
-        "name": "Bodyweight Floor Crunch",
-        "summary": "Bodyweight Floor Crunch: 0.0kg x 12, 0.0kg x 12, 0.0kg x 12"
-      },
-      {
-        "name": "Deadbug Anti-APT Core",
-        "summary": "Deadbug Anti-APT Core: 0.0kg x 6, 0.0kg x 7, 0.0kg x 6"
-      }
-    ],
-    "raw_text": "Workout\n2026-10-21 22:19\nDuration: 61m 54s\nLeg Press\nSet 1: 12 reps x 54.0 kg\nSet 2: 12 reps x 54.0 kg\nSet 3: 12 reps x 54.0 kg\nBodyweight Calf Raise\nSet 1: 20 reps\nSet 2: 20 reps\nSet 3: 15 reps\nLeg Extension\nSet 1: 5 reps x 12.0 kg\nSet 2: 11 reps x 7.5 kg\nSet 3: 9 reps x 7.5 kg\nLying Leg Curl\nSet 1: 12 reps x 5.0 kg\nSet 2: 9 reps x 5.0 kg\nSet 3: 5 reps x 2.5 kg\nCrunch\nSet 1: 12 reps\nSet 2: 12 reps\nSet 3: 12 reps\nDead Bug\nSet 1: 6 reps\nSet 2: 7 reps\nSet 3: 6 reps\nHalf Kneeling Hipflexor Stretch BW\nSet 1: 30 reps\nSet 2: 30 reps",
-    "template_text": "Leg Press: 54.0kg x 12, 54.0kg x 12, 54.0kg x 12\nStanding Calf Raise: 0.0kg x 20, 0.0kg x 20, 0.0kg x 15\nLeg Extension Machine: 12.0kg x 5, 7.5kg x 11, 7.5kg x 9\nLeg Curl Machine: 5.0kg x 12, 5.0kg x 9, 2.5kg x 5\nBodyweight Floor Crunch: 0.0kg x 12, 0.0kg x 12, 0.0kg x 12\nDeadbug Anti-APT Core: 0.0kg x 6, 0.0kg x 7, 0.0kg x 6",
-    "copy_prompt": "/log\n# Session: Legs (Day 3: Legs & Core) (2026-10-21)\nLeg Press: 54.0kg x 12, 54.0kg x 12, 54.0kg x 12\nStanding Calf Raise: 0.0kg x 20, 0.0kg x 20, 0.0kg x 15\nLeg Extension Machine: 12.0kg x 5, 7.5kg x 11, 7.5kg x 9\nLeg Curl Machine: 5.0kg x 12, 5.0kg x 9, 2.5kg x 5\nBodyweight Floor Crunch: 0.0kg x 12, 0.0kg x 12, 0.0kg x 12\nDeadbug Anti-APT Core: 0.0kg x 6, 0.0kg x 7, 0.0kg x 6"
   }
 ]

@@ -1,7 +1,7 @@
 # CURRENT SYSTEM STATUS & OPERATIONAL SNAPSHOT
 
-*Last Refreshed: 2026-12-03 (Morning)*  
-*Active System Version: 2.1 (Dec 2 Dynamic Pull Ingested & Rule 9 Legs & Core Hard-Locked)*  
+*Last Refreshed: 2026-12-05 (Evening)*  
+*Active System Version: 2.2 (Dec 4 Legs & Core Ingested • Rule 9 Unlocked → Dynamic Push Cycle 4)*  
 *Authoritative Record: Local Markdown, CSV databases, and Excel analytics dashboard*
 
 ---
@@ -25,7 +25,13 @@
 ---
 
 ## 3. TRAINING PERFORMANCE & OVERLOAD TRAJECTORY
-All 19 historical workouts (358 total sets) are now fully imported and verified:
+All 20 historical workouts (376 total sets) are now fully imported and verified:
+- **Legs & Core Compliance Session (Dec 4 - W-20261204-01)**: 18 working sets in 50m 11s! Volume: **2,422 kg**:
+  - **Leg Press (Narrow / Mid-Low Stance)**: **54.0 kg × 12, 12, 12 reps** (Maintained Nov 27 & Oct 21 3×12 PR; missed 60.0 kg top-set test).
+  - **Leg Extension Machine**: **12.0 kg × 12, 10, 7 reps (29 reps)** (Maintained Nov 27; performed #2 before Leg Curl instead of prescribed #3 interleave).
+  - **Lying Leg Curl Machine**: **5.0 kg × 10, 9, 7 reps (26 reps)** (Maintained Nov 27; flagged `STAGNANT` vs Oct 21 best `5.0 kg × 12`).
+  - **Bodyweight Calf Raise (`BW_CALF_RAISE`)**: **0.0 kg × 20, 20, 14 reps (54 reps)** (Maintained; did not upgrade to Elevated Single-Leg).
+  - **Anti-APT Core**: Floor Crunch **15, 12, 8** + Deadbug **8, 8, 12** (28 reps). **Hip Flexor Stretch skipped** (app bug copied Nov 27 hold times; excluded).
 - **Dynamic Pull Session (Dec 2 - W-20261202-01)**: 18 sets in ~50m real duration (phone shut off at 88m 23s):
   - **Dumbbell Hammer Curl**: **7.5 kg × 12, 12, 10 (34 total reps @ 7.5 kg)** — **ALL-TIME VOLUME DENSITY PR** (up from 7.5×7, 5×7, 5×6 on Nov 21).
   - **Pull-Up**: **0.0 kg (BW) × 5 reps** (Matched Nov 7 all-time PR).
@@ -79,25 +85,22 @@ All 19 historical workouts (358 total sets) are now fully imported and verified:
 ---
 
 ## 4. IMMEDIATE NEXT SESSION
-- **Scheduled Session**: **LEGS & ANTI-APT CORE (CYCLE 4 • RULE 9 HARD-LOCKED)**
+- **Scheduled Session**: **DYNAMIC PUSH (CYCLE 4 • UPPER CHEST, DUAL LATERALS & LONG-HEAD TRICEPS)**
 - **Target Date**: Immediate / Next Gym Day
-- **Autoregulation Rationale**: Synthesized from `coach_brief_context.py`: **Rule 9 Hard-Lock active** (2 consecutive upper sessions completed: Push Nov 28 + Pull Dec 2). Pulling musculature is fatigued (`2/10`, 1d ago); Legs & Core has rested **6 full days since Nov 27** (`10/10` Freshness). Interleaved under Rule 10 so quads never stack back-to-back.
-- **Focus Movements & Explicit Targets (17 Working Sets + 4 Stretch Holds, Rule 10 Interleaved)**:
-  1. **Leg Press (Narrow / Mid-Low Stance, 0% Glute)**: 3 sets × 8–12 reps @ **60.0 kg top-set / 54.0 kg back-off** *(Warm-up: 27–30 kg × 10; stop cleanly at 90° knee bend)*.
-  2. **Lying Leg Curl (Toes Strictly Dorsiflexed)**: 3 sets × 10–12 reps @ **5.0 kg pin** *(Placed #2 to give quads recovery between pressing and extensions; chase 12, 12, 10+)*.
-  3. **Leg Extension Machine**: 3 sets × 10–15 reps @ **12.0 kg pin** *(Chase 12, 12, 12 with 1s top lockout + 3s negative)*.
-  4. **Elevated Single-Leg Bodyweight Calf Raise (`BW_CALF_RAISE`)**: 3 sets × 12–18 reps/leg @ **0.0 kg BW** *(2s dead stop at bottom stretch; no Standing Calf Machine exists)*.
-  5. **Bodyweight Floor Crunch**: 3 sets × 12–15 reps @ **0.0 kg BW** *(Lower back 100% glued to floor; chase 15, 13, 10+)*.
-  6. **Deadbug Anti-APT Core**: 2 sets × 8–10 slow reps/side @ **0.0 kg BW** *(3s slow extension; zero lumbar arch)*.
-  7. **Half-Kneeling Hip Flexor Stretch**: **4 total holds (2 per leg) × 35–45 sec**.
+- **Autoregulation Rationale**: Synthesized from `coach_brief_context.py`: **Rule 9 Reset (`0` consecutive upper sessions)**. Legs & Core trained Dec 4 (1d ago); Chest, Upper Chest, Lateral Delts, and Triceps have rested **7 full days since Nov 28 (`10/10` Freshness)** and are the most under-dosed muscles in the 14-day window (`3.0` Chest, `1.5` Upper Chest, `3.5` Lateral Delts, `2.5` Triceps sets/wk). Rule 10 interleaved (`Incline DB → Cable Lateral → Smith Bench → DB Lateral → Pec Deck → Overhead Triceps`) with 17 working sets to cure Nov 28's `-58%` Overhead Triceps & `-54%` Pec Deck fatigue crashes and keep duration inside 50–55m.
+- **Focus Movements & Explicit Targets (17 Working Sets, Rule 10 Interleaved)**:
+  1. **Incline Dumbbell Press (30° Bench)**: 3 sets × 7–12 reps @ **22.5 kg top-set / 20.0 kg back-off** *(Warm-up: 12.5×8, 17.5×4; beat Nov 28's `22.5×6` stagnation)*.
+  2. **Cable Lateral Raise (Lengthened)**: 3 sets × 14–16 reps @ **2.5 kg pin** *(Interleaved #2; chase `16, 15, 14+` strict reps — no traps)*.
+  3. **Smith Machine Bench Press**: 3 sets × 8–10 reps @ **47.5 kg top-set / 42.5 kg back-off** *(Form Audit fix: verify 3s eccentric + chest touch before jumping load; beat `42.5×5` Set 3)*.
+  4. **Dumbbell Lateral Raise (Shortened)**: 3 sets × 12–16 reps @ **5.0 kg DBs** *(No 6 kg DB exists; chase `16, 14, 12+` with 2s negative, zero unprescribed extra sets)*.
+  5. **Pec Deck Machine Fly**: 2 sets × 10–12 reps @ **35.0 kg top-set / 30.0 kg back-off** *(Capped at 2 crisp sets = 8 total Chest sets; eliminates Nov 28 `11→5` crash)*.
+  6. **Overhead Cable Triceps Extension**: 3 sets × 10–12 reps @ **20.0 kg pin** *(Placed #6 fresh after 2 non-triceps isolations; stop Set 1 at 1 RIR to cure `12→5` crash; 1 direct triceps exercise optimal with 2 heavy presses)*.
 - **Blueprint Location**: [CURRENT_NEXT_WORKOUT.md](file:///d:/Workspace/fitness_coach/CURRENT_NEXT_WORKOUT.md) & [next_workout.html](file:///d:/Workspace/fitness_coach/OUTPUTS/mobile/next_workout.html)
 
 ---
 
 ## 5. RESOLVED VS REMAINING BOTTLENECKS
-- **Resolved**: Nov 27 Legs & Core ingested, verified, and Rule 9 hard-lock cleared.
-- **Resolved**: Leg Extension 12.0 kg volume PR (12, 10, 7 = 29 reps) & Deadbug 28-rep PR recorded.
-- **Resolved**: Equipment catalog updated (`BW_CALF_RAISE` added; Standing Calf Raise Machine removed from active prescriptions).
-- **Resolved**: Mobile app exporter & JS patched so stretch/hold targets and per-exercise Mind-Muscle Connection cues update accurately.
-- **Resolved**: Dec 2 Dynamic Pull (`W-20261202-01`) ingested, Hammer Curl 34-rep density PR logged, and Rule 9 Hard-Lock triggered for Legs & Core.
-- **Critical Action Required (Biometrics & Nutrition Blind Spot)**: Morning weight (last logged Oct 11, 53d ago) and nutrition/protein logs (last logged Oct 10, 54d ago) are critically stale. Submit a raw check-in via mobile before next `/log` to restore calorie/protein calibration against the 145g/day floor.
+- **Resolved**: Dec 4 Legs & Core (`W-20261204-01`) ingested, app-bug phantom stretch excluded, `ingest_workout.py` superset parser fixed (`18` sets logged cleanly), and Rule 9 hard-lock cleared.
+- **Resolved**: Dynamic Push (Cycle 4) engineered from live telemetry (`coach_brief_context.py`) to fix `INCLINE_DB_PRESS` stagnation, `SMITH_BENCH` Form Audit, and `OVERHEAD_TRICEPS_EXT` / `PEC_DECK_FLY` intra-session crashes.
+- **Critical Action Required (Biometrics & Nutrition Blind Spot)**: Morning weight (last logged `2026-10-11`, **55d ago**) and nutrition/protein logs (last logged `2026-10-10`, **56d ago**) are critically stale. Submit a raw check-in via mobile before next `/log` to restore calorie/protein calibration against the 145g/day floor.
+- **Action Required (Anti-APT Desk Reset)**: Hip Flexor Stretch was skipped on Dec 4—complete 2 × 45s/side daily desk resets immediately.

@@ -1,3 +1,15 @@
+### [2026-12-05 - Update 2.2] - Dec 4 Legs & Core Ingestion, Parser Fix & Dynamic Push (Cycle 4) Synthesis
+- **Legs & Core Ingestion (`W-20261204-01`) & Data Integrity**:
+  - Identified and stripped auto-copied Nov 27 Hip Flexor Stretch lines (`37s, 33s, 40s, 31s`) from the Dec 4 app export after trainee confirmed no stretching was performed.
+  - Fixed `scripts/ingest_workout.py` (`parse_notes_to_sets`) regex so `Set N (superset):` bodyweight lines parse cleanly (`18` working sets ingested: `S-20261204-01-01` through `S-20261204-01-18`).
+  - Logged `50m 11s`, `2,422 kg` volume: **Leg Press (`54.0 kg × 12, 12, 12`)**, **Leg Extension (`12.0 kg × 12, 10, 7`)**, **Lying Leg Curl (`5.0 kg × 10, 9, 7`)**, **Bodyweight Calf Raise (`20, 20, 14`)**, **Floor Crunch (`15, 12, 8`)**, **Deadbug (`8, 8, 12`)**.
+  - Flagged zero progression vs. Nov 27, unexecuted Leg Curl #2 interleave / 60 kg Leg Press test, skipped Hip Flexor Stretch, and 55–56d stale weight/nutrition logs.
+- **Rule 9 Reset → Dynamic Push (Cycle 4) Synthesized (`CURRENT_NEXT_WORKOUT.md`)**:
+  - Built dynamically from `scripts/coach_brief_context.py` (Push rested 7d, 10/10 Freshness; Pull 3d; Legs 1d): **Incline DB Press (`22.5/20.0 kg`) → Cable Lateral Raise (`2.5 kg`) → Smith Bench (`47.5/42.5 kg`, ROM-audited) → DB Lateral Raise (`5.0 kg`) → Pec Deck Fly (`35.0/30.0 kg`, 2 sets) → Overhead Cable Triceps Ext (`20.0 kg`, 1 RIR Set 1 crash fix)** — 17 working sets, Rule 10 interleaved.
+  - Refreshed `DASHBOARD/fitness_dashboard.xlsx`, mobile exports (`OUTPUTS/mobile/`, `docs/`, `bridge/web/`), and verified `audit_integrity.py`, `audit_program.py`, and test suite.
+
+---
+
 ### [2026-12-03 - Update 2.1] - Dec 2 Dynamic Pull Ingestion, Row Diagnosis & Rule 9 Legs & Core Synthesis
 - **Dynamic Pull Ingestion (`W-20261202-01`)**:
   - Ingested 18 sets in ~50m real duration (88m 23s timer due to phone shutdown) from mobile buffer (`WORKOUT_LOGS/incoming_raw_log.txt`).

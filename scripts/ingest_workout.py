@@ -122,7 +122,7 @@ def parse_notes_to_sets(raw_notes, catalog):
             continue
 
         eid, disp_name = match_exercise(line, catalog)
-        is_set_line = bool(re.search(r"set\s*\d+\s*:", line, re.IGNORECASE)) or bool(re.search(r"(?:x|\*|@)\s*\d+", line, re.IGNORECASE))
+        is_set_line = bool(re.search(r"\bset\s*\d+(?:\s*\([^)]*\))?\s*:", line, re.IGNORECASE)) or bool(re.search(r"(?:x|\*|@)\s*\d+", line, re.IGNORECASE))
 
         if not is_set_line:
             current_eid = eid
