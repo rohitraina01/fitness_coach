@@ -67,11 +67,11 @@
 - **Execution Cues**: Close neutral grip (V-bar) or medium width. Pull handle into lower abdomen / belly button. Retract shoulder blades at finish, let scapulae protract under stretch.
 - **Progression Model**: Double progression, 8–12 reps.
 
-### 2.4 Chest-Supported Row Machine (`CHEST_SUPPORTED_ROW`)
-- **Primary Movers**: Mid Trapezius, Rhomboids, Posterior Deltoids.
-- **Advantage**: Eliminates lower back spinal erector fatigue, isolating the scapular retractors.
-- **Execution Cues**: Flared elbow path (~45–60° from torso). Squeeze scapulae together hard at peak contraction.
-- **Progression Model**: Double progression, 8–12 reps.
+### 2.4 Chest-Supported Incline Dumbbell Row (`CHEST_SUPPORTED_DB_ROW`) *(Replaces `CHEST_SUPPORTED_ROW` — No Machine in Gym)*
+- **Primary Movers**: Mid Trapezius, Rhomboids, Posterior Deltoids, Teres Major.
+- **Advantage**: Uses only a 30° incline bench + two dumbbells—eliminates lower-back fatigue and hip-swinging momentum completely.
+- **Execution Cues**: Lie chest-down on a 30° incline bench with feet planted hard. Row both dumbbells smoothly with elbows flared ~45° toward your lower ribcage; squeeze shoulder blades together for 1 second without lifting your chest off the pad.
+- **Progression Model**: Double progression, 10–12 reps per hand. Start at 10.0 kg/hand before testing 12.5 kg/hand.
 
 ### 2.5 Straight-Arm Cable Pulldown (`STRAIGHT_ARM_PULLDOWN`)
 - **Primary Movers**: Latissimus Dorsi (Isolated elbow extension avoided), Teres Major.

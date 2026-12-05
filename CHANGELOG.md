@@ -1,3 +1,12 @@
+### [2026-12-06 - Update 2.4] - Gym Equipment Calibration (No Chest-Supported Row Machine) & Dynamic Pull Slot #5 Fix
+- **Equipment Ground Truth Calibration**:
+  - Trainee confirmed **NO Chest-Supported Row Machine exists in gym**.
+  - Added `CHEST_SUPPORTED_DB_ROW` (`Chest-Supported Incline DB Row`) to `DATA/exercise_catalog.csv` and `EXERCISE_CATALOG.md`, updated `PROFILE.md`, `COACHING_RULES.md`, `CURRENT_PROGRAM.md`, `COACH_MEMORY.md`, `CURRENT_STATUS.md`, `scripts/ingest_workout.py`, and blocked `Chest-Supported Row Machine` prescriptions in `scripts/audit_program.py`.
+  - Updated Dynamic Pull (Cycle 4) slot #5 in `CURRENT_NEXT_WORKOUT.md` to **30° Incline-Bench Chest-Supported DB Row (`10.0 kg/hand`, feeler `8.0 kg × 6`)** using verified incline bench + dumbbells.
+  - Refreshed mobile exports (`OUTPUTS/mobile/`, `docs/`, `bridge/web/`) and verified `audit_integrity.py`, `audit_program.py`, and unit tests.
+
+---
+
 ### [2026-12-05 - Update 2.3] - Dec 5 Dynamic Push Ingestion, Warm-Up Fix & Dynamic Pull (Cycle 4) Synthesis
 - **Dynamic Push Ingestion (`W-20261205-01`) & Parser Calibration**:
   - Fixed `scripts/ingest_workout.py` to classify `12.5 kg` Incline DB warm-ups as `set_type='W'` (`RIR=4`) and fix case-sensitivity on `DYNAMIC` session naming.

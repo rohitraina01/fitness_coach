@@ -48,6 +48,8 @@ def classify_exercise(name):
         return "LAT_PULLDOWN", "LATS_BACK"
     if "one-arm" in n and "row" in n and "db" in n:
         return "DB_SINGLE_ARM_ROW", "LATS_BACK"
+    if "chest-supported incline db row" in n or ("incline" in n and "row" in n):
+        return "CHEST_SUPPORTED_DB_ROW", "LATS_BACK"
     if "chest-supported" in n or "chest supported" in n:
         return "CHEST_SUPPORTED_ROW", "LATS_BACK"
     if "single-arm cable row" in n or "single arm cable row" in n:
@@ -118,6 +120,8 @@ def check_forbidden_equipment(text, context_label, errors):
     lower = text.lower()
     if "standing calf raise" in lower and "no standing calf" not in lower and "lacks" not in lower:
         errors.append(f"{context_label}: Prescribes non-existent 'Standing Calf Raise' machine.")
+    if ("chest-supported row machine" in lower or "chest supported row machine" in lower) and "no chest-supported row" not in lower and "no chest supported row" not in lower and "lacks" not in lower:
+        errors.append(f"{context_label}: Prescribes non-existent 'Chest-Supported Row Machine'.")
     if re.search(r"\b(?:barbell\s+squat|back\s+squat|hip\s+thrust|walking\s+lunge|romanian\s+deadlift)\b", lower):
         if "zero " not in lower and "prohibited" not in lower:
             errors.append(f"{context_label}: Prescribes prohibited glute-dominant movement.")
@@ -189,7 +193,7 @@ def audit_program():
                 errors.append("CURRENT_NEXT_WORKOUT [PUSH]: Missing dual-profile Lateral Raises (Cable + DB).")
         if "PULL" in title and "REAR_DELT_FLY" in eids_seen:
             rd_idx = eids_seen.index("REAR_DELT_FLY")
-            for row_eid in ("SEATED_CABLE_ROW", "DB_SINGLE_ARM_ROW", "CHEST_SUPPORTED_ROW", "SINGLE_ARM_CABLE_ROW"):
+            for row_eid in ("SEATED_CABLE_ROW", "DB_SINGLE_ARM_ROW", "CHEST_SUPPORTED_ROW", "CHEST_SUPPORTED_DB_ROW", "SINGLE_ARM_CABLE_ROW"):
                 if row_eid in eids_seen and rd_idx > eids_seen.index(row_eid):
                     errors.append(f"CURRENT_NEXT_WORKOUT [PULL]: REAR_DELT_FLY should precede {row_eid}.")
 

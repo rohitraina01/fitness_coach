@@ -1,7 +1,7 @@
 # CURRENT SYSTEM STATUS & OPERATIONAL SNAPSHOT
 
-*Last Refreshed: 2026-12-05 (Night)*  
-*Active System Version: 2.3 (Dec 5 Dynamic Push Ingested • Dynamic Pull Cycle 4 Ready)*  
+*Last Refreshed: 2026-12-06 (Early Morning)*  
+*Active System Version: 2.3.1 (Equipment Calibrated: 30° Incline DB Row Replaces Missing Row Machine)*  
 *Authoritative Record: Local Markdown, CSV databases, and Excel analytics dashboard*
 
 ---
@@ -94,13 +94,13 @@ All 21 historical workouts (397 total sets) are now fully imported and verified:
 ## 4. IMMEDIATE NEXT SESSION
 - **Scheduled Session**: **DYNAMIC PULL (CYCLE 4 • LAT WIDTH, CHEST-SUPPORTED ROW STABILITY & ARMS)**
 - **Target Date**: After 1 Rest Day (Dec 6 Rest → Dec 7 Gym)
-- **Autoregulation Rationale**: Synthesized from `coach_brief_context.py`: **Rule 9 Status = 1 consecutive upper session** (`Push` Dec 5; `Pull` unlocked next, after which Legs & Core hard-locks). Lats, Upper Back, Rear Delts, and Biceps last trained Dec 2 (3d+ rested, `9/10` Freshness), while Push muscles need 48–72h recovery after Dec 5's 77m session. Replaces awkward `DB_SINGLE_ARM_ROW` with high-stability **`CHEST_SUPPORTED_ROW`** (65d layoff feeler first), restores **`REAR_DELT_FLY` (#2 fresh)** before all rows, and moves **`SEATED_CABLE_ROW` (#3)** before any curls to eliminate Dec 2's `60×8,6` bicep-exhaustion crash. **17 working sets**, strictly capped inside **50–55m**.
+- **Autoregulation Rationale**: Synthesized from `coach_brief_context.py`: **Rule 9 Status = 1 consecutive upper session** (`Push` Dec 5; `Pull` unlocked next, after which Legs & Core hard-locks). Lats, Upper Back, Rear Delts, and Biceps last trained Dec 2 (3d+ rested, `9/10` Freshness), while Push muscles need 48–72h recovery after Dec 5's 77m session. Replaces awkward `DB_SINGLE_ARM_ROW` with **`CHEST_SUPPORTED_DB_ROW` (30° Incline-Bench Chest-Supported DB Row — gym lacks Chest-Supported Row Machine)**, restores **`REAR_DELT_FLY` (#2 fresh)** before all rows, and moves **`SEATED_CABLE_ROW` (#3)** before any curls to eliminate Dec 2's `60×8,6` bicep-exhaustion crash. **17 working sets**, strictly capped inside **50–55m**.
 - **Focus Movements & Explicit Targets (17 Working Sets, Rule 10 Interleaved)**:
   1. **Lat Pulldown (Neutral / Close Grip, Straps)**: 3 sets × 8–12 reps @ **50.0 kg top-set / 45.0 kg back-off** *(Warm-up: `30.0×8`; skip pre-fatiguing Pull-Ups to beat Dec 2's `45×9,8,7`)*.
   2. **Reverse Pec Deck (Rear Delt Fly)**: 3 sets × 10–15 reps @ **17.5 kg pin** *(Placed #2 fresh before heavy rows to cure `STAGNANT` `17.5×10` vs `17.5×12` PR)*.
   3. **Seated Cable Row (V-Bar, Straps)**: 3 sets × 8–12 reps @ **65.0 kg top-set / 60.0 kg back-off** *(Placed #3 before curls; chase `65×10–12, 60×12, 12`)*.
   4. **EZ-Bar Bicep Curl**: 2 sets × 10–12 reps @ **20.0 kg bar** *(2 crisp sets cure `STAGNANT` `20×10` without frying grip/arms before #5)*.
-  5. **Chest-Supported Row Machine**: 3 sets × 10–12 reps @ **20.0 kg pin** *(65d layoff feeler `15.0 kg × 6` first! Replaces awkward DB Row swing; swaps: Single-Arm Cable Row or Incline-Bench DB Row)*.
+  5. **Chest-Supported Incline DB Row (30° Bench)**: 3 sets × 10–12 reps @ **10.0 kg/hand DBs** *(Feeler `8.0 kg × 6` first! Chest glued to 30° bench eliminates awkward DB Row swing without needing a row machine; swaps: Wide-Grip Seated Cable Row or Straight-Arm Pulldown)*.
   6. **Dumbbell Hammer Curl**: 3 sets × 10–14 reps @ **7.5 kg DBs** *(Last after all rows finish; Form Audit verified 2s negative, pinned elbows)*.
 - **Blueprint Location**: [CURRENT_NEXT_WORKOUT.md](file:///d:/Workspace/fitness_coach/CURRENT_NEXT_WORKOUT.md) & [next_workout.html](file:///d:/Workspace/fitness_coach/OUTPUTS/mobile/next_workout.html)
 
@@ -108,6 +108,6 @@ All 21 historical workouts (397 total sets) are now fully imported and verified:
 
 ## 5. RESOLVED VS REMAINING BOTTLENECKS
 - **Resolved**: Dec 5 Dynamic Push (`W-20261205-01`) ingested, `12.5 kg` warm-up properly tagged `W` (`RIR=4`), and `ingest_workout.py` `DYNAMIC` naming fixed.
-- **Resolved**: Dynamic Pull (Cycle 4) engineered from live telemetry (`coach_brief_context.py`) replacing DB Single-Arm Row with `CHEST_SUPPORTED_ROW`, placing curls strictly after primary rows, and enforcing a 17-set / 50–55m cap.
+- **Resolved**: Equipment calibrated (`CHEST_SUPPORTED_DB_ROW` added; non-existent Chest-Supported Row Machine removed from prescriptions and blocked in `audit_program.py`). Dynamic Pull (Cycle 4) updated with 30° Incline-Bench Chest-Supported DB Row (`10.0 kg/hand`), curls moved after primary rows, and 17-set / 50–55m cap enforced.
 - **Critical Action Required (Weak-Day Recovery + Biometrics/Nutrition Blind Spot)**: Take **1 full rest day** before Dynamic Pull, hit **145–150g protein + maintenance/slight-deficit carbs (1,850 kcal)**, and submit morning weight (`2026-10-11` = **55d stale**) + nutrition (`2026-10-10` = **56d stale**) via mobile before next `/log`.
 - **Action Required (Execution Discipline)**: Never skip prescribed Set 2 back-off drops (`Incline DB` / `Smith Bench`) and stop adding unprescribed dropsets/extra sets that push sessions past 55m.

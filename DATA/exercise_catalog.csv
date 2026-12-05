@@ -13,6 +13,7 @@ PULL_UP,Pull-Up,Lats,"Upper Back, Biceps",Bodyweight,6-10,180,bw_plus,Tier 1
 LAT_PULLDOWN,Lat Pulldown,Lats,"Upper Back, Biceps",Cable,8-12,150,machine_pin,Tier 1
 SEATED_CABLE_ROW,Seated Cable Row,Upper Back,"Lats, Biceps, Rear Delts",Cable,8-12,120,machine_pin,Tier 2
 CHEST_SUPPORTED_ROW,Chest-Supported Row Machine,Upper Back,"Rear Delts, Rhomboids, Biceps",Machine,8-12,120,machine_pin,Tier 2
+CHEST_SUPPORTED_DB_ROW,Chest-Supported Incline DB Row,Upper Back,"Rear Delts, Rhomboids, Biceps",Dumbbell,10-12,120,per_hand,Tier 2
 STRAIGHT_ARM_PULLDOWN,Straight-Arm Cable Pulldown,Lats,Teres Major,Cable,12-15,90,machine_pin,Tier 1
 DB_SINGLE_ARM_ROW,One-Arm Dumbbell Row,Lats,"Upper Back, Biceps",Dumbbell,8-12,90,per_hand,Tier 2
 BARBELL_ROW,Barbell Bent-Over Row,Upper Back,"Lats, Biceps, Spinal Erectors",Barbell,8-10,150,combined,Tier 2

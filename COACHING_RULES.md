@@ -53,8 +53,8 @@ For compound movements (e.g. Incline DB Press, Smith Machine Bench, Lat Pulldown
 ## 4. HIGH-STABILITY BRACING MANDATE
 Hypertrophy requires mechanical stability. When the torso or pelvis is wobbling, the nervous system down-regulates motor unit recruitment to the target muscle to protect the spine and joints.
 - **Pulling Stability**: Unstable, seated freestanding cable rows are prohibited. Always prioritize:
-  1. **Chest-Supported Row Machines** (sternum glued to pad, zero spinal torque).
-  2. **Bench-Braced One-Arm Dumbbell Rows** (knee and hand planted firmly on flat bench).
+  1. **30° Incline-Bench Chest-Supported Dumbbell Rows** (sternum glued to incline bench pad, zero hip swing or spinal torque — gym lacks Chest-Supported Row Machine).
+  2. **Bench-Braced One-Arm Dumbbell Rows** (knee and hand planted flat on bench).
   3. **Lifting Wrist Straps**: Mandatory on all vertical lat pulldowns and heavy rows to completely remove grip/forearm fatigue from the back equation.
 - **Pressing Stability**: Bench set rigidly to 30° on Incline DB Press. Shoulders depressed down into back pockets before unracking.
 

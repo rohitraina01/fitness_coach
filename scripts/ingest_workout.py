@@ -58,6 +58,8 @@ def match_exercise(line, catalog):
         return "SINGLE_ARM_LAT_PULLDOWN", "Single-Arm Cable Lat Pulldown"
     if "single arm cable row" in line_clean or "single arm lat row" in line_clean or "single arm row" in line_clean:
         return "SINGLE_ARM_CABLE_ROW", "Single-Arm Cable Row"
+    if ("chest supported" in line_clean and "db" in line_clean) or ("incline" in line_clean and "row" in line_clean):
+        return "CHEST_SUPPORTED_DB_ROW", "Chest-Supported Incline DB Row"
     if "straight arm pulldown" in line_clean or "straight arm" in line_clean:
         return "STRAIGHT_ARM_PULLDOWN", "Straight-Arm Cable Pulldown"
     if "lat pulldown" in line_clean:
@@ -397,7 +399,7 @@ def ingest_from_buffer(extra_notes=""):
     declared_name = name_match.group(1).strip() if name_match else ""
 
     push_eids = {"INCLINE_DB_PRESS", "FLAT_BB_BENCH", "SMITH_BENCH", "PEC_DECK_FLY", "TRICEPS_PUSHDOWN", "ROPE_PUSHDOWN", "OVERHEAD_TRICEPS_EXT", "DB_LATERAL_RAISE", "CABLE_LATERAL_RAISE", "INCLINE_MACHINE_PRESS"}
-    pull_eids = {"LAT_PULLDOWN", "SEATED_CABLE_ROW", "STRAIGHT_ARM_PULLDOWN", "REAR_DELT_FLY", "EZ_BAR_CURL", "HAMMER_CURL", "PULL_UP", "SINGLE_ARM_CABLE_ROW", "SINGLE_ARM_LAT_PULLDOWN", "DB_SINGLE_ARM_ROW", "CHEST_SUPPORTED_ROW"}
+    pull_eids = {"LAT_PULLDOWN", "SEATED_CABLE_ROW", "STRAIGHT_ARM_PULLDOWN", "REAR_DELT_FLY", "EZ_BAR_CURL", "HAMMER_CURL", "PULL_UP", "SINGLE_ARM_CABLE_ROW", "SINGLE_ARM_LAT_PULLDOWN", "DB_SINGLE_ARM_ROW", "CHEST_SUPPORTED_ROW", "CHEST_SUPPORTED_DB_ROW"}
     leg_eids = {"LEG_PRESS", "LEG_EXTENSION", "LEG_CURL", "CALF_RAISE", "BW_CALF_RAISE", "DEADBUG", "FLOOR_CRUNCH"}
     
     eids_in_sets = {s["exercise"] for s in sets}
