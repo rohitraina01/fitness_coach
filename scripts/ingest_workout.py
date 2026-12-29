@@ -163,6 +163,10 @@ def parse_notes_to_sets(raw_notes, catalog):
             set_type = "W"
         elif target_eid == "INCLINE_DB_PRESS" and load <= 15.0 and any("20" in l or "22.5" in l for l in lines):
             set_type = "W"
+        elif target_eid == "STRAIGHT_ARM_PULLDOWN" and load <= 10.0:
+            set_type = "W"
+        elif target_eid == "LAT_PULLDOWN" and load <= 25.0 and any(re.search(r"(?:4[05]|5[05]|60)(?:\.\d+)?\s*kg", l, re.IGNORECASE) for l in lines):
+            set_type = "W"
         elif is_dropset_line:
             # If the immediate preceding set was the same exercise, check load
             if sets_data and sets_data[-1]["exercise"] == target_eid:

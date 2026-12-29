@@ -1,7 +1,7 @@
 # CURRENT SYSTEM STATUS & OPERATIONAL SNAPSHOT
 
-*Last Refreshed: 2026-12-06 (Early Morning)*  
-*Active System Version: 2.3.1 (Equipment Calibrated: 30° Incline DB Row Replaces Missing Row Machine)*  
+*Last Refreshed: 2026-12-30 (Early Morning)*  
+*Active System Version: 2.4.0 (Dec 29 Pull Logged • Rule 9 Hard-Lock to Legs & Core Cycle 5)*  
 *Authoritative Record: Local Markdown, CSV databases, and Excel analytics dashboard*
 
 ---
@@ -25,7 +25,14 @@
 ---
 
 ## 3. TRAINING PERFORMANCE & OVERLOAD TRAJECTORY
-All 21 historical workouts (397 total sets) are now fully imported and verified:
+All 22 historical workouts (410 total sets) are now fully imported and verified:
+- **Dynamic Pull Session (Dec 29 - W-20261229-01)**: 11 working sets + 2 warm-ups in 60m 42s! Working Volume: **4,425.0 kg** *(First session after 24d layoff; 4 sessions in 30d)*:
+  - **Seated Cable Row (V-Bar)**: **65.0 kg × 12, 12, 12 (36 total reps @ 65.0 kg)** — **ALL-TIME VOLUME DENSITY PR** (beat Nov 21's 34 reps; erased Dec 2's `60×8, 6` crash; cleared for **70.0 kg** top-set test next Pull).
+  - **Close-Grip Lat Pulldown**: `20.0×15 (W)` → **50.0 kg × 7, 45.0 kg × 8, 45.0 kg × 8** (matched Nov 21 `50×7` +2 back-off reps).
+  - **Machine Rear Delt Fly**: **17.5 kg × 12, 15.0 kg × 12, 15.0 kg × 11** (fresh #2 cured Dec 2's `STAGNANT` `17.5×10`!).
+  - **EZ-Bar Bicep Curl**: **20.0 kg × 12, 20.0 kg × 11** (23 reps in 2 sets — best 2-set output of last 4 Pull sessions).
+  - **Straight-Arm Cable Pulldown**: `10.0 kg × 15 (W)` (lat primer).
+  - *Omitted*: `#5 Chest-Supported Incline DB Row` (3 sets) & `#6 DB Hammer Curl` (3 sets).
 - **Dynamic Push Session (Dec 5 - W-20261205-01)**: 20 working/drop sets + 1 warm-up in 77m 28s! Volume: **2,852.5 kg** *(Note: "Weak day today")*:
   - **Single-Arm Cable Lateral Raise**: **2.5 kg × 15, 16, 16 (47 total reps)** — **ALL-TIME VOLUME DENSITY PR** (+8 reps vs Nov 28).
   - **Pec Deck Machine Fly**: **35.0 kg × 12 reps** (Matched PR), followed by crashed **30.0 kg × 6, 4** (unprescribed 3rd set).
@@ -92,22 +99,23 @@ All 21 historical workouts (397 total sets) are now fully imported and verified:
 ---
 
 ## 4. IMMEDIATE NEXT SESSION
-- **Scheduled Session**: **DYNAMIC PULL (CYCLE 4 • LAT WIDTH, CHEST-SUPPORTED ROW STABILITY & ARMS)**
-- **Target Date**: After 1 Rest Day (Dec 6 Rest → Dec 7 Gym)
-- **Autoregulation Rationale**: Synthesized from `coach_brief_context.py`: **Rule 9 Status = 1 consecutive upper session** (`Push` Dec 5; `Pull` unlocked next, after which Legs & Core hard-locks). Lats, Upper Back, Rear Delts, and Biceps last trained Dec 2 (3d+ rested, `9/10` Freshness), while Push muscles need 48–72h recovery after Dec 5's 77m session. Replaces awkward `DB_SINGLE_ARM_ROW` with **`CHEST_SUPPORTED_DB_ROW` (30° Incline-Bench Chest-Supported DB Row — gym lacks Chest-Supported Row Machine)**, restores **`REAR_DELT_FLY` (#2 fresh)** before all rows, and moves **`SEATED_CABLE_ROW` (#3)** before any curls to eliminate Dec 2's `60×8,6` bicep-exhaustion crash. **17 working sets**, strictly capped inside **50–55m**.
-- **Focus Movements & Explicit Targets (17 Working Sets, Rule 10 Interleaved)**:
-  1. **Lat Pulldown (Neutral / Close Grip, Straps)**: 3 sets × 8–12 reps @ **50.0 kg top-set / 45.0 kg back-off** *(Warm-up: `30.0×8`; skip pre-fatiguing Pull-Ups to beat Dec 2's `45×9,8,7`)*.
-  2. **Reverse Pec Deck (Rear Delt Fly)**: 3 sets × 10–15 reps @ **17.5 kg pin** *(Placed #2 fresh before heavy rows to cure `STAGNANT` `17.5×10` vs `17.5×12` PR)*.
-  3. **Seated Cable Row (V-Bar, Straps)**: 3 sets × 8–12 reps @ **65.0 kg top-set / 60.0 kg back-off** *(Placed #3 before curls; chase `65×10–12, 60×12, 12`)*.
-  4. **EZ-Bar Bicep Curl**: 2 sets × 10–12 reps @ **20.0 kg bar** *(2 crisp sets cure `STAGNANT` `20×10` without frying grip/arms before #5)*.
-  5. **Chest-Supported Incline DB Row (30° Bench)**: 3 sets × 10–12 reps @ **10.0 kg/hand DBs** *(Feeler `8.0 kg × 6` first! Chest glued to 30° bench eliminates awkward DB Row swing without needing a row machine; swaps: Wide-Grip Seated Cable Row or Straight-Arm Pulldown)*.
-  6. **Dumbbell Hammer Curl**: 3 sets × 10–14 reps @ **7.5 kg DBs** *(Last after all rows finish; Form Audit verified 2s negative, pinned elbows)*.
+- **Scheduled Session**: **LEGS & ANTI-APT CORE (CYCLE 5 • RULE 9 HARD-LOCKED)**
+- **Target Date**: Next Gym Session (Dec 30 or Dec 31 — **26d Layoff Feeler Sets Required**)
+- **Autoregulation Rationale**: Synthesized from `coach_brief_context.py`: **Rule 9 Status = 2 consecutive upper sessions** (`Push` Dec 5 + `Pull` Dec 29) → **HARD-LOCKED TO LEGS & CORE**. Quads, Hamstrings, Calves, and Abs last trained **2026-12-04 (26d ago, 10/10 Freshness, 0 sets/14d)**, while Pull musculature is fatigued (`2/10`). **Rule 10 Interleaved** (`Leg Press → Lying Leg Curl → Leg Extension → Elevated Single-Leg BW Calf Raise → Floor Crunch → Deadbug → Hip Flexor Stretch`) across **17 working sets + 4 stretch holds**, strictly inside **50–55m**.
+- **Focus Movements & Explicit Targets (17 Working Sets + 4 Holds)**:
+  1. **Leg Press (Narrow / Mid-Low Stance — 0% Glute)**: 3 sets × 8–12 reps @ **54.0 kg Anchor / 60.0 kg Top-Set Test** *(Feeler: `35.0 kg × 6` after 26d layoff)*.
+  2. **Lying Leg Curl Machine (Dorsiflexed Feet)**: 3 sets × 8–12 reps @ **5.0 kg Pin** *(Placed #2 before Leg Extension to interleave & cure `STAGNANT` `5×10` vs `5×12` best)*.
+  3. **Leg Extension Machine (Quad Sweep)**: 3 sets × 10–12 reps @ **12.0 kg Pin** *(Feeler: `7.5 kg × 6`; chase `12×12, 11, 9+`)*.
+  4. **Elevated Single-Leg / BW Calf Raise (NO Machine)**: 3 sets × 12–20 reps @ **0.0 kg BW** *(2s dead-stop bottom stretch)*.
+  5. **Bodyweight Floor Crunch (Anti-APT Core)**: 3 sets × 12–18 reps @ **0.0 kg BW** *(Lower back glued 100% flat)*.
+  6. **Deadbug Anti-APT Core**: 2 sets × 8–12 reps/side @ **0.0 kg BW** *(3s slow extension)*.
+  7. **Half-Kneeling Hip Flexor Stretch**: **4 total holds (2 per leg × 35–45 seconds)** *(Actually perform — zero skipped/auto-copied holds!)*.
 - **Blueprint Location**: [CURRENT_NEXT_WORKOUT.md](file:///d:/Workspace/fitness_coach/CURRENT_NEXT_WORKOUT.md) & [next_workout.html](file:///d:/Workspace/fitness_coach/OUTPUTS/mobile/next_workout.html)
 
 ---
 
 ## 5. RESOLVED VS REMAINING BOTTLENECKS
-- **Resolved**: Dec 5 Dynamic Push (`W-20261205-01`) ingested, `12.5 kg` warm-up properly tagged `W` (`RIR=4`), and `ingest_workout.py` `DYNAMIC` naming fixed.
-- **Resolved**: Equipment calibrated (`CHEST_SUPPORTED_DB_ROW` added; non-existent Chest-Supported Row Machine removed from prescriptions and blocked in `audit_program.py`). Dynamic Pull (Cycle 4) updated with 30° Incline-Bench Chest-Supported DB Row (`10.0 kg/hand`), curls moved after primary rows, and 17-set / 50–55m cap enforced.
-- **Critical Action Required (Weak-Day Recovery + Biometrics/Nutrition Blind Spot)**: Take **1 full rest day** before Dynamic Pull, hit **145–150g protein + maintenance/slight-deficit carbs (1,850 kcal)**, and submit morning weight (`2026-10-11` = **55d stale**) + nutrition (`2026-10-10` = **56d stale**) via mobile before next `/log`.
-- **Action Required (Execution Discipline)**: Never skip prescribed Set 2 back-off drops (`Incline DB` / `Smith Bench`) and stop adding unprescribed dropsets/extra sets that push sessions past 55m.
+- **Resolved**: Dec 29 Dynamic Pull (`W-20261229-01`) ingested with proper warm-up classification (`STRAIGHT_ARM_PULLDOWN` `10×15 W`, `LAT_PULLDOWN` `20×15 W`), `ingest_workout.py` updated for future Pull warm-ups, Seated Row PR & Rear Delt / EZ Curl fixes logged.
+- **Critical Action Required (Rule 9 + Attendance Consistency)**: Execute **Legs & Core (Cycle 5)** next — zero upper-body sessions allowed until Legs are logged. Rebuild training cadence beyond **4 sessions in 30 days** (just exited a 24d gap!).
+- **Critical Action Required (Biometrics & Nutrition Blind Spot)**: Morning weight (`2026-10-11` = **80d stale**) and nutrition (`2026-10-10` = **81d stale**) are critically outdated. Submit current weight, calories, and protein via the mobile check-in box immediately.
+- **Action Required (Session Completion & Pacing)**: Do not skip the last 2 exercises of a session (Dec 29 skipped 6/17 sets = 35%), and tighten rest timers so 17 sets finish in 50–55m instead of 60m for 11 sets.

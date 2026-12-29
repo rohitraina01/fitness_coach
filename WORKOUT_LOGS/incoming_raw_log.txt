@@ -1,30 +1,5 @@
 # INCOMING WORKOUT LOG BUFFER
-# Date: 2026-12-29 02:03
-# Session: Pull
+# This file receives raw logs submitted from the mobile web app.
+# When you return to your laptop, tell the coach "/log" or "process my incoming log", and it will read this file automatically.
 
-Workout
-2026-12-29 19:05
-Duration: 60m 42s
-
-Straight Arm Pulldown
-Set 1: 15 reps x 10.0 kg
-
-Close Grip Lat Pulldown
-Set 1: 15 reps x 20.0 kg
-Set 2: 7 reps x 50.0 kg
-Set 3: 8 reps x 45.0 kg
-Set 4: 8 reps x 45.0 kg
-
-Machine Rear Delt Fly
-Set 1: 12 reps x 17.5 kg
-Set 2: 12 reps x 15.0 kg
-Set 3: 11 reps x 15.0 kg
-
-Seated Cable Row
-Set 1: 12 reps x 65.0 kg
-Set 2: 12 reps x 65.0 kg
-Set 3: 12 reps x 65.0 kg
-
-EZ Bar Curl
-Set 1: 12 reps x 20.0 kg
-Set 2: 11 reps x 20.0 kg
+(No pending unprocessed logs)

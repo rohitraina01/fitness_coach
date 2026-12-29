@@ -1,3 +1,16 @@
+### [2026-12-30 - Update 2.5] - Dec 29 Dynamic Pull Ingestion (Row PR), Warm-Up Fix & Rule 9 Legs & Core (Cycle 5)
+- **Dynamic Pull Ingestion (`W-20261229-01`) & Parser Calibration**:
+  - Updated `scripts/ingest_workout.py` to classify `STRAIGHT_ARM_PULLDOWN` (`<= 10.0 kg`) and ramp `LAT_PULLDOWN` (`<= 25.0 kg` when `>= 40.0 kg` working sets exist) as `set_type='W'` (`RIR=4`).
+  - Ingested `13` sets (`2` warm-ups + `11` working, `60m 42s`, `4,425.0 kg` working volume) from mobile buffer `WORKOUT_LOGS/incoming_raw_log.txt` and cleared buffer.
+  - Smashed **Seated Cable Row All-Time Volume Density PR (`65.0 kg × 12, 12, 12 = 36 reps`)** (clearing `70.0 kg` test next Pull), matched `LAT_PULLDOWN` (`50×7, 45×8, 8`), cured `REAR_DELT_FLY` (`17.5×12, 15×12, 15×11` fresh #2), and logged best 2-set `EZ_BAR_CURL` (`20×12, 11 = 23 reps`).
+  - Flagged 24-day layoff (4 sessions in 30d), omitted `#5 CHEST_SUPPORTED_DB_ROW` & `#6 HAMMER_CURL` (6/17 sets skipped), slow pacing (`60m 42s` for 11 working sets), and **80–81d stale biometrics/nutrition**.
+- **Rule 9 Hard-Lock → Legs & Core (Cycle 5) Synthesized (`CURRENT_NEXT_WORKOUT.md`)**:
+  - `Push` (Dec 5) + `Pull` (Dec 29) = **2 consecutive upper sessions**; Legs last trained `2026-12-04` (26d ago).
+  - Dynamically engineered 17 working sets + 4 stretch holds (Rule 10 interleaved + mandatory 26d layoff feeler sets): **Leg Press (`54/60 kg`) → Lying Leg Curl (`5 kg`, #2 interleave) → Leg Extension (`12 kg`) → Elevated Single-Leg BW Calf Raise → Floor Crunch → Deadbug (2 sets) → Half-Kneeling Hip Flexor Stretch (4 holds × 35–45s)**.
+  - Refreshed `DASHBOARD/fitness_dashboard.xlsx`, mobile exports (`OUTPUTS/mobile/`, `docs/`, `bridge/web/`), and verified `audit_integrity.py`, `audit_program.py`, and unit tests.
+
+---
+
 ### [2026-12-06 - Update 2.4] - Gym Equipment Calibration (No Chest-Supported Row Machine) & Dynamic Pull Slot #5 Fix
 - **Equipment Ground Truth Calibration**:
   - Trainee confirmed **NO Chest-Supported Row Machine exists in gym**.
